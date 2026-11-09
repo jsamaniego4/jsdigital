@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>JS Digital Co.</title>
@@ -186,10 +187,6 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rg
 @media (max-width:980px){.trustbar .wrap{grid-template-columns:1fr 1fr}.tb{padding:20px 16px}.tb:nth-child(3){border-left:0;padding-left:0}.tb:nth-child(n+3){border-top:1px solid var(--line)}}
 @media (max-width:520px){.trustbar .wrap{grid-template-columns:1fr}.tb{border-left:0;padding:18px 0}.tb+.tb{border-top:1px solid var(--line)}}
 
-.works{background:var(--soft)}
-.works .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 14px;padding-block:28px}
-.works small{font:600 13px/1 var(--f-sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-right:10px}
-.works span{font:500 15.5px/1 var(--f-sans);padding:11px 16px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
 
 /* ---------- Sections ---------- */
 section{padding-block:120px}
@@ -569,6 +566,8 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 @media (prefers-reduced-motion:reduce){.lh-visual path{stroke-dashoffset:0}.track{width:auto}.set{flex-wrap:wrap;justify-content:center;padding:0 16px}.set+.set{display:none}}
 </style>
+</head>
+<body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="mark" viewBox="0 0 64 64">
@@ -694,12 +693,6 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
     </div>
   </div>
 
-  <div class="works">
-    <div class="wrap">
-      <small>Connects with the tools you use</small>
-      <span>Outlook</span><span>Teams</span><span>Excel</span><span>SharePoint</span><span>OneDrive</span><span>Web forms</span><span>Your CRM</span>
-    </div>
-  </div>
 
   <!-- PROBLEM -->
   <section id="problem">
@@ -1146,7 +1139,7 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
           <span class="kicker">Who you're working with</span>
           <h2>An Engineer Who Speaks Plain English.</h2>
         </div>
-        <p>I'm Jorge, a software engineer from Long Island. At Leviton, I build AI apps, APIs, and automations on Azure for enterprise IT. I started JS Digital Co. to bring that same technology to local businesses, without the enterprise price tag.</p>
+        <p>I'm Jorge, a software engineer from Long Island. I build AI apps, APIs, and automations on Azure for enterprise IT. I started JS Digital Co. to bring that same technology to local businesses, without the enterprise price tag.</p>
         <p>You deal with me directly. I'll learn how your business runs, explain everything without jargon, and only automate what makes sense.</p>
         <div class="creds">
           <div><b>15+<small>hrs / week</small></b><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span>Manual work saved with automations I built in enterprise IT</span></div>
@@ -1465,3 +1458,5 @@ var SHOW_OFFER=false;
   if(!seen) setTimeout(function(){ if(!document.hidden && !dlg.open) dlg.showModal() },8000);
 })();
 </script>
+</body>
+</html>
