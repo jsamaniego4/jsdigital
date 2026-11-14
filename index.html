@@ -177,15 +177,6 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rg
 @media (max-width:480px){.fgrid{grid-template-columns:1fr}.panel{padding:24px}}
 
 /* ---------- Trust bar ---------- */
-.trustbar{background:var(--card);border-bottom:1px solid var(--line)}
-.trustbar .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
-.tb{display:flex;align-items:center;gap:14px;padding:26px 22px;border-left:1px solid var(--line)}
-.tb:first-child{border-left:0;padding-left:0}
-.tb .ic{width:46px;height:46px;border-radius:12px;background:var(--soft);color:var(--accent-text);display:grid;place-items:center;flex:none}
-.tb b{display:block;font-size:17px;font-weight:600;line-height:1.25}
-.tb span{display:block;font-size:14.5px;color:var(--muted);line-height:1.35}
-@media (max-width:980px){.trustbar .wrap{grid-template-columns:1fr 1fr}.tb{padding:20px 16px}.tb:nth-child(3){border-left:0;padding-left:0}.tb:nth-child(n+3){border-top:1px solid var(--line)}}
-@media (max-width:520px){.trustbar .wrap{grid-template-columns:1fr}.tb{border-left:0;padding:18px 0}.tb+.tb{border-top:1px solid var(--line)}}
 
 
 /* ---------- Sections ---------- */
@@ -197,14 +188,22 @@ section{padding-block:120px}
 
 /* problem split */
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
-.split .pic{border-radius:28px;aspect-ratio:5/4;max-width:100%}
-.split .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,10,8,.7),transparent 55%)}
-.split .pic .tagline{position:absolute;left:24px;right:24px;bottom:22px;z-index:1;color:#F8F4EF;font:500 18px/1.35 var(--f-sans)}
-.tasks{display:grid;margin-top:30px;border-top:1px solid var(--line)}
-.tasks div{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:18px}
-.tasks s{color:var(--muted);text-decoration-color:rgba(242,106,27,.75);text-decoration-thickness:1px}
-.tasks em{font-style:normal;font:600 12px/1 var(--f-sans);letter-spacing:.06em;text-transform:uppercase;color:var(--good);background:rgba(31,138,76,.1);padding:7px 9px;border-radius:6px;white-space:nowrap}
-@media (max-width:940px){.split{grid-template-columns:1fr;gap:40px}}
+.split .pic{border-radius:32px;aspect-ratio:1/1;max-width:100%;box-shadow:0 0 0 1px rgba(255,255,255,.07),0 50px 90px -45px rgba(242,106,27,.55),0 30px 60px -30px rgba(0,0,0,.6)}
+.split .pic img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.split .pic:hover img{transform:scale(1.04)}
+.split .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,10,8,.75),rgba(12,10,8,0) 50%),radial-gradient(120% 80% at 100% 0%,rgba(12,10,8,.35),transparent 60%)}
+.split .pic .tagline{position:absolute;left:20px;right:20px;bottom:20px;z-index:1;display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:18px;background:rgba(18,14,11,.45);border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);color:#F8F4EF;font:500 17px/1.35 var(--f-sans)}
+.split .pic .tagline::before{content:"";width:8px;height:8px;border-radius:50%;flex:none;background:var(--accent);box-shadow:0 0 0 4px rgba(242,106,27,.25),0 0 14px rgba(242,106,27,.8)}
+.tasks{display:grid;gap:10px;margin-top:34px;counter-reset:task}
+.tasks div{counter-increment:task;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:16px;padding:15px 16px 15px 18px;border-radius:18px;background:var(--card);border:1px solid var(--line);font-size:17px;transition:border-color .25s,transform .25s,background .25s}
+.tasks div::before{content:counter(task,decimal-leading-zero);font:500 12px/1 var(--f-mono);color:var(--accent-text);opacity:.8}
+.tasks div:hover{border-color:rgba(242,106,27,.45);transform:translateX(4px)}
+.tasks s{color:var(--muted);text-decoration-color:rgba(242,106,27,.6);text-decoration-thickness:1.5px}
+.tasks em{display:inline-flex;align-items:center;gap:8px;font-style:normal;font:600 11.5px/1 var(--f-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--good);background:rgba(76,194,127,.1);border:1px solid rgba(76,194,127,.25);padding:7px 12px 7px 10px;border-radius:999px;white-space:nowrap}
+.tasks em::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor}
+@media (max-width:940px){.split{grid-template-columns:1fr;gap:40px}.split .pic{aspect-ratio:4/3}}
+@media (max-width:520px){.tasks div{grid-template-columns:auto minmax(0,1fr);row-gap:10px}.tasks em{grid-column:2;justify-self:start}}
+@media (prefers-reduced-motion:reduce){.split .pic img,.tasks div{transition:none}}
 
 /* services */
 .services{background:var(--soft)}
@@ -383,14 +382,6 @@ section{padding-block:120px}
 .next-page:hover i{transform:translateX(6px)}
 
 /* collaborators */
-.collab{background:var(--card);border-bottom:1px solid var(--line)}
-.collab .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 18px;padding-block:26px}
-.collab small{font:600 13px/1 var(--f-sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-right:6px}
-.co{display:flex;align-items:center;gap:12px;padding:10px 20px 10px 10px;border-radius:999px;border:1px solid var(--line);background:var(--soft);text-decoration:none;transition:border-color .2s}
-.co:hover{border-color:var(--accent)}
-.co .av{width:42px;height:42px;border-radius:50%;background:var(--night);color:var(--accent);display:grid;place-items:center;font:700 14px/1 var(--f-sans);flex:none}
-.co b{display:block;font-size:16.5px;font-weight:600;line-height:1.2}
-.co em{display:block;font-style:normal;font-size:13.5px;color:var(--muted)}
 
 /* workflow cards */
 .wf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -675,24 +666,6 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
     </div>
   </div>
 
-  <!-- TRUST BAR -->
-  <div class="trustbar">
-    <div class="wrap">
-      <div class="tb"><span class="ic"><svg width="22" height="22" aria-hidden="true"><use href="#cloud"/></svg></span><div><b>Built on Microsoft Azure</b><span>Enterprise-grade cloud</span></div></div>
-      <div class="tb"><span class="ic"><svg width="22" height="22" aria-hidden="true"><use href="#lock"/></svg></span><div><b>Your data stays yours</b><span>Runs in your own Microsoft account</span></div></div>
-      <div class="tb"><span class="ic"><svg width="22" height="22" aria-hidden="true"><use href="#user"/></svg></span><div><b>Humans stay in control</b><span>You approve anything important</span></div></div>
-      <div class="tb"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><div><b>Local to Long Island</b><span>We meet you in person</span></div></div>
-    </div>
-  </div>
-
-  <div class="collab">
-    <div class="wrap">
-      <small>Proud to collaborate with</small>
-      <a class="co" href="https://rickscleanwhips.com" target="_blank" rel="noopener"><span class="av" aria-hidden="true">R</span><span><b>Rick's Clean Whips</b><em>Website &amp; Google integration ↗</em></span></a>
-      <a class="co" href="#results"><span class="av" aria-hidden="true">JR</span><span><b>JR Construction Paving</b><em>AI lead assistant</em></span></a>
-    </div>
-  </div>
-
 
   <!-- PROBLEM -->
   <section id="problem">
@@ -811,7 +784,7 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
       </div>
 
       <div class="pkg">
-        <div class="pic photo"><img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=1100&q=70" alt="Contractor in a safety vest on a job site" loading="lazy"></div>
+        <div class="pic photo"><img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=1100&q=70" alt="A laptop showing site analytics next to a monitor displaying a business website" loading="lazy"></div>
         <div class="body">
           <span class="tag">Add-on package</span>
           <h3>Website &amp; Marketing Package</h3>
