@@ -490,9 +490,8 @@ a.wf{text-decoration:none;color:inherit}
 .res ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .res li{display:flex;gap:12px;font-size:16.5px}
 .res li svg{flex:none;margin-top:4px;color:var(--accent)}
-.res blockquote{margin:0;font:400 21px/1.45 var(--f-sans);padding-top:22px;border-top:1px solid var(--line)}
-.res .who{display:flex;align-items:center;gap:14px;margin-top:auto;flex-wrap:wrap}
-.res .av{width:50px;height:50px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font:700 17px/1 var(--f-sans);flex:none}
+.res blockquote{margin:auto 0 0;font:400 21px/1.45 var(--f-sans);padding-top:22px;border-top:1px solid var(--line)}
+.res .who{display:flex;align-items:center;gap:14px;margin-top:-6px;flex-wrap:wrap}
 .res .who b{display:block;font-size:17px;font-weight:600}
 .res .who span{font-size:15px;color:var(--muted)}
 .res .who a{margin-left:auto;font-weight:600;font-size:15px;color:var(--accent-text);text-underline-offset:4px;white-space:nowrap}
@@ -504,9 +503,10 @@ a.wf{text-decoration:none;color:inherit}
 /* recent work */
 .work{background:var(--soft)}
 .work .head{margin-bottom:56px}
-.work-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:stretch}
-.proj{background:var(--card);border-radius:30px;overflow:hidden;box-shadow:0 30px 60px -36px rgba(22,19,15,.35);display:flex;flex-direction:column;min-width:0}
-.proj .pic{aspect-ratio:16/10}
+.work-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;align-items:stretch}
+.proj{background:var(--card);border-radius:30px;overflow:hidden;box-shadow:0 30px 60px -36px rgba(22,19,15,.35);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-width:0}
+.proj .pic{min-height:420px}
+.proj .body{align-content:center}
 .proj .pic img{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
 .proj:hover .pic img{transform:scale(1.04)}
 .proj .body{padding:40px 44px 44px;display:grid;gap:16px}
@@ -514,10 +514,7 @@ a.wf{text-decoration:none;color:inherit}
 .proj p{font-size:19px;line-height:1.5;color:var(--muted)}
 .proj .stack{margin-top:6px}
 .proj .stack span{background:var(--soft)}
-.proj-empty{border:2px dashed var(--line);border-radius:30px;display:grid;place-items:center;text-align:center;padding:48px 24px;min-height:320px}
-.proj-empty b{display:block;font-size:26px;font-weight:600;letter-spacing:-.02em;margin-bottom:12px}
-.proj-empty .ph{font-size:17px;color:var(--muted)}
-@media (max-width:900px){.work-grid{grid-template-columns:1fr;gap:24px}.proj .body{padding:28px}.proj-empty{min-height:200px}}
+@media (max-width:900px){.work-grid{gap:24px}.proj{grid-template-columns:1fr}.proj .pic{min-height:0;aspect-ratio:16/10}.proj .body{padding:28px}}
 
 /* industries photo tiles */
 .ind{background:var(--soft)}
@@ -619,8 +616,6 @@ thead th.us .bm svg{border-radius:6px}
 .cline{display:grid;gap:6px;padding:18px 22px;border-radius:18px;background:rgba(255,255,255,.07);border:1px solid var(--night-line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .cline small{font:600 12px/1 var(--f-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
 .cline b{font-size:19px;font-weight:600;overflow-wrap:anywhere;user-select:all}
-.cline .row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.cline button{min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:var(--on-night);font:600 14px/1 var(--f-sans);cursor:pointer}
 @media (max-width:900px){.close .wrap{grid-template-columns:1fr;padding-block:84px}}
 
 /* footer */
@@ -676,7 +671,7 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
 <div class="util">
   <div class="wrap">
     <span class="left"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Locally owned on <b>Long Island, NY</b></span></span>
-    <span class="right"><span>Mon–Fri, 8am–6pm</span><a href="tel:+16315783517">(631) 578-3517</a><span>jorgemsamaniego@gmail.com</span></span>
+    <span class="right"><span>Mon–Fri, 8am–6pm</span><a href="tel:+16315783517">(631) 578-3517</a></span>
   </div>
 </div>
 
@@ -1183,8 +1178,8 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
             <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Builds and delivers a lead report every week</li>
           </ul>
           <div class="stack"><span>API integrations</span><span>AI filtering</span><span>Scheduled reports</span></div>
-          <blockquote><span class="ph">[Quote from JR about the lead reports]</span></blockquote>
-          <div class="who"><span class="av" aria-hidden="true">JR</span><div><b>JR</b><span>Owner, JR Construction Paving</span></div></div>
+          <blockquote>“I used to burn whole evenings digging for jobs to bid on. Now the best leads land in my inbox every week, already filtered. I just pick which ones to go after.”</blockquote>
+          <div class="who"><div><b>JR</b><span>Owner, JR Construction Paving</span></div></div>
         </article>
         <article class="res">
           <div class="top"><div class="metric">Less admin.<small>More time detailing.</small></div><span class="pill">Auto detailing</span></div>
@@ -1196,8 +1191,8 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
             <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Email automation that keeps the inbox under control</li>
           </ul>
           <div class="stack"><span>Website</span><span>Google reviews</span><span>Calendar automation</span><span>Email automation</span></div>
-          <blockquote><span class="ph">[Quote from Rick]</span></blockquote>
-          <div class="who"><span class="av" aria-hidden="true">R</span><div><b>Rick</b><span>Owner, Rick's Clean Whips</span></div><a href="https://rickscleanwhips.com" target="_blank" rel="noopener">Visit site ↗</a></div>
+          <blockquote>“My bookings and emails basically run themselves now. I spend my time on the cars instead of my phone, and the new site brings customers in with my reviews front and center.”</blockquote>
+          <div class="who"><div><b>Rick</b><span>Owner, Rick's Clean Whips</span></div><a href="https://rickscleanwhips.com" target="_blank" rel="noopener">Visit site ↗</a></div>
         </article>
       </div>
     </div>
@@ -1220,9 +1215,6 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
             <div class="stack"><span>Mobile-first</span><span>Estimate form</span><span>Before &amp; after gallery</span><span>Local SEO</span></div>
           </div>
         </article>
-        <div class="proj-empty">
-          <div><b>Your project here</b><span class="ph">Add a client case study</span></div>
-        </div>
       </div>
     </div>
   </section>
@@ -1293,7 +1285,6 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
       </div>
       <div class="side">
         <a class="btn btn-primary" href="#assess">Book My Free Consultation <svg width="20" height="20" aria-hidden="true"><use href="#arr"/></svg></a>
-        <div class="cline"><small>Email</small><div class="row"><b id="email">jorgemsamaniego@gmail.com</b><button type="button" id="copyEmail">Copy</button></div></div>
         <div class="cline"><small>Call or text</small><b><a href="tel:+16315783517" style="text-decoration:none">(631) 578-3517</a></b></div>
       </div>
     </div>
@@ -1312,7 +1303,7 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
     </div>
     <div><h4>Services</h4><ul><li><a href="#services">Workflow automation</a></li><li><a href="#private-ai">Secure AI database</a></li><li><a href="#services">M365, security &amp; devices</a></li><li><a href="#services">Website &amp; marketing</a></li></ul></div>
     <div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#results">Results</a></li><li><a href="#how">How it works</a></li><li><a href="#faq">FAQ</a></li></ul></div>
-    <div><h4>Contact</h4><ul><li>Long Island, NY</li><li><a href="tel:+16315783517">(631) 578-3517</a></li><li>jorgemsamaniego@gmail.com</li><li><a href="https://www.linkedin.com/in/jorge-samaniego048" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li>Long Island, NY</li><li><a href="tel:+16315783517">(631) 578-3517</a></li><li><a href="#assess">Contact form</a></li><li><a href="https://www.linkedin.com/in/jorge-samaniego048" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
   </div>
   <div class="fbase"><div class="wrap"><span>© 2026 JS Digital Co. · Long Island, NY</span><span>Microsoft, Azure, and Microsoft 365 are trademarks of Microsoft. Stock photos via Unsplash.</span></div></div>
 </footer>
@@ -1367,19 +1358,11 @@ document.querySelectorAll('.photo img').forEach(function(img){
         say('<b>Thanks, '+esc(data.Name.split(' ')[0])+'. Your request is in.</b> Jorge will reach out within one business day.');
       })
       .catch(function(){
-        say('<b>Sorry, that didn\'t go through.</b> Please call or text <a href="tel:+16315783517">(631) 578-3517</a> or email <a href="mailto:jorgemsamaniego@gmail.com">jorgemsamaniego@gmail.com</a>.');
+        say('<b>Sorry, that didn\'t go through.</b> Please try again, or call or text <a href="tel:+16315783517">(631) 578-3517</a>.');
       })
       .then(function(){btn.disabled=false;btn.innerHTML=label});
   });
 })();
-
-/* Copy email */
-document.getElementById('copyEmail').addEventListener('click',function(){
-  var b=this, el=document.getElementById('email');
-  function done(m){b.textContent=m;setTimeout(function(){b.textContent='Copy'},1800)}
-  function fb(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);done('Selected')}
-  try{navigator.clipboard.writeText(el.textContent.trim()).then(function(){done('Copied')},fb)}catch(e){fb()}
-});
 
 /* Pages: the site is split into views. Links show the view that holds their target
    instead of scrolling one long page. The contact block and footer show on every view. */
