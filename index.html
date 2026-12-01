@@ -3,9 +3,193 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>JS Digital Co.</title>
+<title>Website Design &amp; Automation in Nassau &amp; Suffolk County, NY | JS Digital Co.</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Automation and secure AI consulting on Microsoft Azure for Long Island businesses.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#13100D">
+<meta name="description" content="Custom website design and business automation for Long Island businesses in Nassau and Suffolk County, NY. Plus private AI and Microsoft 365 setup. Free consultation.">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ProfessionalService",
+ "name": "JS Digital Co.",
+ "description": "Custom website design and business automation for Nassau and Suffolk County businesses on Long Island, NY, plus private AI and Microsoft 365 setup.",
+ "telephone": "+1-631-578-3517",
+ "founder": {
+  "@type": "Person",
+  "name": "Jorge Samaniego"
+ },
+ "sameAs": [
+  "https://www.linkedin.com/in/jorge-samaniego048"
+ ],
+ "openingHours": "Mo-Fr 08:00-18:00",
+ "areaServed": [
+  {
+   "@type": "AdministrativeArea",
+   "name": "Nassau County, NY"
+  },
+  {
+   "@type": "AdministrativeArea",
+   "name": "Suffolk County, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Hempstead, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Garden City, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Mineola, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Hicksville, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Levittown, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Massapequa, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Freeport, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Valley Stream, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Rockville Centre, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Long Beach, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Great Neck, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Manhasset, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Oyster Bay, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Syosset, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Westbury, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Glen Cove, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Bethpage, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Plainview, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Melville, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Huntington, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Commack, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Smithtown, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Hauppauge, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Islip, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Bay Shore, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Babylon, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Lindenhurst, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Deer Park, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Brentwood, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Ronkonkoma, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Patchogue, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Stony Brook, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Port Jefferson, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Riverhead, NY"
+  },
+  {
+   "@type": "City",
+   "name": "Southampton, NY"
+  },
+  {
+   "@type": "City",
+   "name": "East Hampton, NY"
+  }
+ ],
+ "knowsAbout": [
+  "Website design",
+  "Local SEO",
+  "Google Business Profile",
+  "Business automation",
+  "Private AI",
+  "Microsoft 365",
+  "Microsoft Azure"
+ ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&family=JetBrains+Mono:wght@400;500;600&display=swap">
@@ -79,6 +263,18 @@ h1,h2,h3,h4{margin:0;font-family:var(--f-sans);text-wrap:balance}
 .util .right{display:flex;gap:20px}
 .util .right a{text-decoration:none;color:var(--on-night);font-weight:600}
 @media (max-width:760px){.util .right{display:none}}
+/* service-area strip: visible, readable, pauses on hover */
+.areas{flex:1;min-width:0;display:flex;align-items:center;gap:10px}
+.areas-lbl{flex:none;color:var(--on-night);font-weight:600;padding-left:16px;border-left:1px solid var(--night-line)}
+.areas-run{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.areas-move{display:flex;width:max-content;animation:areas 110s linear infinite}
+.areas-run:hover .areas-move{animation-play-state:paused}
+.areas ul{display:flex;list-style:none;margin:0;padding:0}
+.areas li{position:relative;white-space:nowrap;padding:0 12px 0 22px}
+.areas li::before{content:"";position:absolute;left:6px;top:50%;width:4px;height:4px;margin-top:-2px;border-radius:50%;background:var(--accent)}
+@keyframes areas{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.areas-move{animation:none}}
+@media (max-width:760px){.util .left{display:none}.areas-lbl{padding-left:0;border-left:0}}
 
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(19,16,13,.9);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);color:var(--on-night);border-bottom:1px solid var(--night-line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:14px}
@@ -87,11 +283,18 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rg
 .nav ul a:hover{opacity:1}
 .nav ul a[aria-current="page"]{opacity:1;color:var(--accent)}
 .nav .right{display:flex;align-items:center;gap:22px}
-.nav .tel{font:600 18px/1 var(--f-sans);text-decoration:none;white-space:nowrap}
-.nav .btn{min-height:50px;padding:0 26px;font-size:17px}
+.nav .btn{min-height:46px;padding:0 24px;font-size:16px}
+/* wide screens: equal space between logo, menu, and button */
+@media (min-width:1261px){
+  .nav{padding-block:16px}
+  .nav ul{gap:4px;font-size:16px}
+  .nav ul a{display:inline-flex;align-items:center;min-height:40px;padding:0 15px;border-radius:999px;transition:opacity .15s,background .15s,color .15s}
+  .nav ul a:hover{background:rgba(255,255,255,.07)}
+  .nav ul a[aria-current="page"]{background:rgba(242,106,27,.14)}
+}
 @media (max-width:1260px){.nav{flex-wrap:wrap;row-gap:10px}.nav ul{order:3;flex-basis:100%;min-width:0;overflow-x:auto;gap:8px;font-size:15px;scrollbar-width:none}.nav ul::-webkit-scrollbar{display:none}.nav ul a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.07)}}
 @media (max-width:1260px){.nav ul{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent);padding-right:28px}}
-@media (max-width:640px){.nav .tel{display:none}.nav .btn{padding:0 16px;font-size:14.5px;min-height:44px}.brand small{display:none}.brand b{font-size:19px}.brand svg{width:40px;height:40px}}
+@media (max-width:640px){.nav .btn{padding:0 16px;font-size:14.5px;min-height:44px}.brand small{display:none}.brand b{font-size:19px}.brand svg{width:40px;height:40px}}
 
 /* ---------- Hero ---------- */
 .hero{position:relative;color:var(--on-night);isolation:isolate}
@@ -228,6 +431,12 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rg
 .consult .cx h2{font-size:clamp(38px,4.6vw,62px);font-weight:600;line-height:1.02;letter-spacing:-.035em;margin-top:20px}
 .consult .cx .lede{font-size:20px;line-height:1.5;color:var(--on-night-muted);margin-top:22px;max-width:44ch}
 @media (max-width:1000px){.consult .wrap{grid-template-columns:minmax(0,1fr);gap:48px}}
+/* unlisted consultation pages */
+.talk-back{display:inline-flex;margin-bottom:28px;font-size:15px;font-weight:600;color:var(--on-night-muted);text-decoration:none}
+.talk-back:hover{color:var(--on-night)}
+.talk-points{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:12px}
+.talk-points li{display:flex;gap:12px;font-size:17px;line-height:1.45;color:var(--on-night)}
+.talk-points svg{flex:none;margin-top:3px;color:var(--accent)}
 
 /* ---------- Trust bar ---------- */
 
@@ -275,6 +484,9 @@ section{padding-block:120px}
 .svc .row{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .svc .tag{font:600 12px/1 var(--f-sans);letter-spacing:.06em;text-transform:uppercase;background:rgba(242,106,27,.14);color:var(--accent-text);padding:8px 12px;border-radius:999px}
 .svc.dark .tag{background:rgba(242,106,27,.2);color:var(--accent)}
+.svc .btn{width:100%;min-height:50px;font-size:16px;padding:0 20px}
+.svc.dark .btn-ghost{color:var(--on-night);box-shadow:inset 0 0 0 2px rgba(255,255,255,.3)}
+.svc.dark .btn-ghost:hover{box-shadow:inset 0 0 0 2px var(--on-night)}
 @media (max-width:980px){.svc-grid{grid-template-columns:1fr}}
 /* bubbly service cards */
 .svc{position:relative;overflow:hidden;isolation:isolate;border-radius:34px;padding:36px 30px 30px;transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .35s,border-color .35s}
@@ -296,7 +508,7 @@ section{padding-block:120px}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .svc:not(.dark) li{background:rgba(255,255,255,.05)}}
 
 /* growth package */
-.pkg{margin-top:22px;border-radius:26px;overflow:hidden;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--card);border:1px solid var(--line)}
+.pkg{margin-bottom:22px;border-radius:26px;overflow:hidden;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--card);border:1px solid var(--line)}
 .pkg .pic{min-height:320px}
 .pkg .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 60%,rgba(12,10,8,.2))}
 .pkg .body{padding:40px;display:grid;gap:18px;align-content:center}
@@ -361,19 +573,35 @@ section{padding-block:120px}
 
 /* ---------- Private AI ---------- */
 .kb-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px;align-items:center}
-.chat{border-radius:26px;background:var(--soft);border:1px solid var(--line);padding:18px;display:grid;gap:14px;min-width:0}
-.chat .top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 8px 12px;border-bottom:1px solid var(--line)}
-.chat .top b{display:flex;align-items:center;gap:10px;font-size:16px;font-weight:600}
-.chat .top b i{width:30px;height:30px;border-radius:9px;background:var(--night);color:var(--accent);display:grid;place-items:center}
-.chat .top span{display:inline-flex;align-items:center;gap:7px;font:500 12px/1 var(--f-sans);color:var(--good);background:rgba(31,138,76,.1);padding:7px 9px;border-radius:6px}
-.msg{max-width:88%;padding:14px 16px;border-radius:18px;font-size:16px;line-height:1.5}
-.msg.q{justify-self:end;background:var(--night);color:var(--on-night);border-bottom-right-radius:6px}
+.chat{border-radius:22px;background:var(--card);border:1px solid var(--line);overflow:hidden;display:grid;min-width:0;box-shadow:0 50px 90px -45px rgba(0,0,0,.6),0 30px 60px -40px rgba(242,106,27,.35)}
+.chat .win{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--soft);border-bottom:1px solid var(--line)}
+.chat .dots{display:flex;gap:7px}
+.chat .dots i{width:11px;height:11px;border-radius:50%;background:#FF5F57}
+.chat .dots i:nth-child(2){background:#FEBC2E}
+.chat .dots i:nth-child(3){background:#28C840}
+.chat .win b{display:flex;align-items:center;gap:9px;margin:0 auto 0 8px;font-size:14.5px;font-weight:600}
+.chat .win b i{width:26px;height:26px;border-radius:8px;background:var(--night);color:var(--accent);display:grid;place-items:center}
+.chat .secure{display:inline-flex;align-items:center;gap:6px;font:500 12px/1 var(--f-sans);color:var(--good);background:rgba(31,138,76,.1);border:1px solid rgba(76,194,127,.28);padding:6px 10px;border-radius:999px;white-space:nowrap}
+.chat-body{display:grid;grid-template-columns:184px minmax(0,1fr)}
+.srcs{display:flex;flex-direction:column;gap:12px;padding:18px 12px;background:var(--soft);border-right:1px solid var(--line);min-width:0}
+.srcs small{font:600 11px/1 var(--f-sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:0 8px}
+.srcs ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.srcs li{display:flex;align-items:center;gap:8px;padding:8px;border-radius:8px;font-size:13px;color:var(--ink);min-width:0}
+.srcs li:first-child{background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+.srcs li svg{flex:none;color:var(--accent-text)}
+.srcs li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.srcs .sync{margin-top:auto;display:flex;align-items:center;gap:8px;padding:0 8px;font-size:12px;color:var(--muted)}
+.srcs .sync i{width:7px;height:7px;border-radius:50%;background:var(--good);box-shadow:0 0 8px var(--good)}
+.chat .pane{display:grid;gap:12px;padding:16px;min-width:0}
+@media (max-width:640px){.chat-body{grid-template-columns:minmax(0,1fr)}.srcs{display:none}.chat .secure{display:none}}
+.msg{max-width:92%;padding:13px 15px;border-radius:18px;font-size:16px;line-height:1.5}
+.msg.q{justify-self:end;background:var(--accent);color:var(--on-accent);font-weight:500;border-bottom-right-radius:6px}
 .msg.a{justify-self:start;background:var(--card);border:1px solid var(--line);border-bottom-left-radius:6px}
 .msg.a b{font-weight:600}
 .src{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .src span{display:inline-flex;align-items:center;gap:6px;font:500 12px/1 var(--f-sans);padding:7px 9px;border-radius:7px;background:var(--soft);border:1px solid var(--line);color:var(--muted)}
 .src span svg{color:var(--accent-text)}
-.feed{display:grid;gap:14px;align-content:start;height:380px;overflow-y:auto;overscroll-behavior:contain;padding:4px 2px}
+.feed{display:grid;gap:14px;align-content:start;height:420px;overflow-y:auto;overscroll-behavior:contain;padding:4px 2px}
 .msg.typing{display:flex;gap:5px;padding:18px}
 .msg.typing i{width:7px;height:7px;border-radius:50%;background:var(--muted);animation:blink 1s infinite}
 .msg.typing i:nth-child(2){animation-delay:.15s}
@@ -389,13 +617,42 @@ section{padding-block:120px}
 .chat .input input::placeholder{color:var(--muted)}
 .chat .input button{width:44px;height:44px;border-radius:50%;border:0;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;flex:none;cursor:pointer}
 .chat .input button:hover{background:var(--accent-hi)}
-.chat .ex{font:500 11.5px/1 var(--f-sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:center}
+.chat .ex{font:500 11.5px/1 var(--f-sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:center;padding:12px;background:var(--soft);border-top:1px solid var(--line)}
 .kb-points{display:grid;margin-top:8px;border-top:1px solid var(--line)}
 .kb-points>div{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
 .kb-points .ic{width:44px;height:44px;border-radius:12px;background:rgba(242,106,27,.12);color:var(--accent-text);display:grid;place-items:center}
 .kb-points h3{font-size:20px;font-weight:600;line-height:1.25}
 .kb-points p{font-size:16px;color:var(--muted);margin-top:4px}
 @media (max-width:980px){.kb-grid{grid-template-columns:1fr;gap:44px}.kb-grid>.chat{order:2}}
+.kb-cta{display:flex;align-items:center;flex-wrap:wrap;gap:12px 18px;margin-top:28px}
+.kb-cta span{font-size:15px;color:var(--muted)}
+.kb-how{margin-top:110px}
+.kb-how-head{margin-bottom:44px}
+.kb-steps{position:relative;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.kb-steps::before{content:"";position:absolute;left:27px;right:27px;top:26px;height:2px;border-radius:2px;background:linear-gradient(90deg,rgba(242,106,27,.2),rgba(242,106,27,.7) 55%,rgba(76,194,127,.7))}
+.kb-steps::after{content:"";position:absolute;top:21px;left:27px;width:140px;height:12px;border-radius:12px;background:radial-gradient(closest-side,rgba(255,138,61,.95),transparent);animation:kbrun 4.5s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes kbrun{from{left:0;opacity:0}12%{opacity:1}88%{opacity:1}to{left:calc(100% - 140px);opacity:0}}
+.kb-steps li{position:relative;display:grid;grid-template-rows:auto 1fr;gap:20px}
+.kb-num{position:relative;z-index:1;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font:600 15px/1 var(--f-mono);color:var(--accent-text);background:var(--bg);box-shadow:inset 0 0 0 2px rgba(242,106,27,.6),0 0 0 7px var(--bg),0 0 24px -4px rgba(242,106,27,.6)}
+.kb-steps li.done .kb-num{color:var(--good);box-shadow:inset 0 0 0 2px rgba(76,194,127,.65),0 0 0 7px var(--bg),0 0 24px -4px rgba(76,194,127,.55)}
+.kb-card{position:relative;overflow:hidden;height:100%;display:flex;flex-direction:column;gap:12px;padding:28px 26px 26px;border-radius:24px;background:var(--card);border:1px solid var(--line);transition:transform .35s cubic-bezier(.34,1.56,.64,1),border-color .3s,box-shadow .3s}
+.kb-card::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--accent),transparent 80%);opacity:0;transition:opacity .3s}
+.kb-steps li:hover .kb-card{transform:translateY(-6px);border-color:rgba(242,106,27,.45);box-shadow:0 30px 60px -30px rgba(242,106,27,.45)}
+.kb-steps li:hover .kb-card::before{opacity:1}
+.kb-steps li.done .kb-card{background:linear-gradient(160deg,rgba(242,106,27,.16),var(--card) 60%);border-color:rgba(242,106,27,.35)}
+.kb-ic{width:54px;height:54px;margin-bottom:6px;border-radius:16px;display:grid;place-items:center;color:#fff;background:linear-gradient(145deg,var(--accent-hi),var(--accent));box-shadow:0 14px 28px -12px rgba(242,106,27,.8)}
+.kb-card b{font-size:21px;font-weight:600;letter-spacing:-.015em;line-height:1.2}
+.kb-card p{font-size:16px;color:var(--muted)}
+.kb-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:10px}
+.kb-tags span{font:600 12px/1 var(--f-sans);padding:7px 11px;border-radius:999px;background:var(--soft);border:1px solid var(--line);color:var(--ink)}
+@media (max-width:860px){
+  .kb-how{margin-top:80px}
+  .kb-steps{grid-template-columns:minmax(0,1fr);gap:22px}
+  .kb-steps::before{left:26px;right:auto;top:27px;bottom:27px;width:2px;height:auto;background:linear-gradient(180deg,rgba(242,106,27,.2),rgba(242,106,27,.7) 55%,rgba(76,194,127,.7))}
+  .kb-steps::after{display:none}
+  .kb-steps li{grid-template-columns:54px minmax(0,1fr);grid-template-rows:auto;align-items:start;gap:16px}
+}
+@media (prefers-reduced-motion:reduce){.kb-steps::after{display:none}.kb-card{transition:none}}
 
 /* services header: black and white photo with brand-coloured stripes */
 .lines-hero{position:relative;overflow:hidden;isolation:isolate;background:#0A0806;color:var(--on-night);min-height:min(80vh,780px);display:grid;align-items:center}
@@ -428,10 +685,34 @@ section{padding-block:120px}
 .tool i{width:44px;height:44px;border-radius:12px;background:#FFFFFF;box-shadow:0 4px 14px -6px rgba(0,0,0,.4);display:grid;place-items:center;flex:none}
 
 /* pages: one view shows at a time */
-.view{animation:viewin .4s ease}
+.view{position:relative;z-index:2;animation:viewin .4s ease}
 @keyframes viewin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.pager{border-top:1px solid var(--line)}
-.pager .wrap{padding-block:44px}
+/* the "Next" strip overlaps the top of the closing photo section */
+:root{--pg:140px;--pgap:48px}
+.pager{position:relative;z-index:2;height:var(--pg);margin-bottom:calc(-1 * var(--pg));color:var(--on-night)}
+.pager .wrap{position:relative;height:100%;display:flex;align-items:center}
+.pager .wrap::after{content:"";position:absolute;left:16px;top:calc(50% + 50px);width:3px;height:calc(var(--pg) / 2 - 50px + var(--pgap) + 2px);border-radius:3px;background:linear-gradient(180deg,rgba(242,106,27,0),rgba(242,106,27,.55) 45%,var(--accent));transform-origin:top;transition:transform 1s cubic-bezier(.65,0,.35,1)}
+.pager .wrap::before{content:"";position:absolute;left:13px;top:calc(50% + 50px);width:9px;height:9px;border-radius:50%;background:var(--accent-hi);box-shadow:0 0 12px 2px rgba(255,138,61,.8);opacity:0;animation:pgdrop 3.2s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes pgdrop{0%{transform:translateY(0);opacity:0}15%{opacity:1}80%{opacity:1}100%{transform:translateY(calc(var(--pg) / 2 - 54px + var(--pgap)));opacity:0}}
+.pager .next-page{flex:1}
+.pager .next-page small{color:var(--accent-hi)}
+.pager .next-page b{color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.5)}
+.pager .next-page i{box-shadow:0 0 0 10px rgba(242,106,27,.14),0 18px 40px -12px rgba(242,106,27,.9)}
+main:has(.view:not([hidden]) > .pager) .close .wrap{padding-top:calc(var(--pg) + var(--pgap))}
+@media (max-width:900px){:root{--pg:130px;--pgap:36px}.pager .wrap::after,.pager .wrap::before{top:calc(50% + 40px)}.pager .wrap::after{height:calc(var(--pg) / 2 - 40px + var(--pgap) + 2px)}}
+/* closing section: one continuous top-to-bottom flow */
+.close::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(45% 55% at 80% 88%,rgba(242,106,27,.22),transparent 70%),linear-gradient(180deg,transparent 40%,rgba(242,106,27,.06))}
+.close .kicker::before{width:30px}
+html.flow-js .close .wrap>div>*,html.flow-js .close .side>*{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+html.flow-js .close.in .wrap>div>*,html.flow-js .close.in .side>*{opacity:1;transform:none}
+html.flow-js .close.in .wrap>div>:nth-child(1){transition-delay:.15s}
+html.flow-js .close.in .wrap>div>:nth-child(2){transition-delay:.3s}
+html.flow-js .close.in .wrap>div>:nth-child(3){transition-delay:.45s}
+html.flow-js .close.in .side>:nth-child(1){transition-delay:.6s}
+html.flow-js .close.in .side>:nth-child(2){transition-delay:.72s}
+html.flow-js .pager .wrap::after{transform:scaleY(0)}
+html.flow-js main.flow-in .pager .wrap::after{transform:scaleY(1)}
+@media (prefers-reduced-motion:reduce){.pager .wrap::before{display:none}html.flow-js .close .wrap>div>*,html.flow-js .close .side>*{opacity:1;transform:none;transition:none}html.flow-js .pager .wrap::after{transform:none}}
 .next-page{display:flex;align-items:center;justify-content:space-between;gap:20px;text-decoration:none}
 .next-page small{display:block;font:600 14px/1 var(--f-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent-text);margin-bottom:12px}
 .next-page b{display:block;font:600 clamp(28px,3.6vw,44px)/1.05 var(--f-sans);letter-spacing:-.03em}
@@ -447,9 +728,35 @@ section{padding-block:120px}
 .wf .ic{width:52px;height:52px;border-radius:14px;background:rgba(242,106,27,.12);color:var(--accent-text);display:grid;place-items:center}
 .wf h3{font-size:24px;font-weight:600;letter-spacing:-.02em;line-height:1.15}
 .wf p{font-size:16.5px;color:var(--muted)}
-.wf .flow{margin-top:auto;padding-top:16px;border-top:1px dashed var(--line);font:500 12.5px/1.7 var(--f-sans);color:var(--muted)}
-.wf .flow b{color:var(--accent-text);font-weight:600}
+.wf .flow{list-style:none;margin:auto 0 0;padding:18px 0 0;border-top:1px dashed var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:10px 0}
+.wf .flow li{position:relative;display:inline-flex;align-items:center;gap:6px;font:600 12px/1 var(--f-sans);letter-spacing:.01em;white-space:nowrap;padding:7px 10px;border-radius:999px;background:var(--soft);border:1px solid var(--line);color:var(--ink);transition:border-color .25s,background .25s,transform .25s}
+.wf .flow li:not(:last-child){margin-right:26px}
+.wf .flow li:not(:last-child)::before{content:"";position:absolute;right:-18px;top:50%;width:14px;height:2px;margin-top:-1px;border-radius:2px;background:linear-gradient(90deg,rgba(242,106,27,.25),var(--accent))}
+.wf .flow li:not(:last-child)::after{content:"";position:absolute;right:-22px;top:50%;margin-top:-4px;border:4px solid transparent;border-left:5px solid var(--accent);border-right:0}
+.wf .flow li.ai{background:rgba(242,106,27,.14);border-color:rgba(242,106,27,.45);color:var(--accent-text)}
+.wf .flow li.end{background:rgba(76,194,127,.1);border-color:rgba(76,194,127,.35);color:var(--good);padding-left:25px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%234CC27F' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:9px center}
+.wf:hover .flow li{border-color:rgba(242,106,27,.55);transform:translateY(-1px)}
+.wf:hover .flow li:nth-child(2){transition-delay:.08s}
+.wf:hover .flow li:nth-child(3){transition-delay:.16s}
+.wf:hover .flow li:nth-child(4){transition-delay:.24s}
+.wf:hover .flow li.end{border-color:rgba(76,194,127,.6)}
+@media (prefers-reduced-motion:reduce){.wf .flow li{transition:none}}
 @media (max-width:980px){.wf-grid{grid-template-columns:1fr 1fr}}
+/* photo tops on service and workflow cards */
+.svc-pic,.wf-pic{flex:none}
+.svc-pic{height:210px;margin:-36px -30px 0}
+.wf-pic{height:170px;margin:-30px -28px 0}
+.svc-pic::after,.wf-pic::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,var(--card))}
+.svc.dark .svc-pic::after{background:linear-gradient(180deg,rgba(0,0,0,0) 45%,var(--night))}
+.svc-pic img,.wf-pic img{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.svc:hover .svc-pic img,.wf:hover .wf-pic img{transform:scale(1.06)}
+.svc-pic + .row{position:relative;z-index:1;margin-top:-52px;align-items:flex-end}
+.svc-pic + .row .tag{background:var(--card);box-shadow:inset 0 0 0 100px rgba(242,106,27,.14)}
+.svc.dark .svc-pic + .row .tag{background:var(--night);box-shadow:inset 0 0 0 100px rgba(242,106,27,.2)}
+.svc:not(.dark) .svc-pic + .row .ic{background:var(--card);box-shadow:inset 0 0 0 100px rgba(242,106,27,.16),inset 0 0 0 1px rgba(242,106,27,.4),0 12px 26px -12px rgba(0,0,0,.55)}
+.wf:has(.wf-pic){overflow:hidden;border-radius:28px;padding-bottom:26px}
+.wf-pic + .ic{position:relative;z-index:1;margin-top:-44px;width:58px;height:58px;border-radius:50%;background:var(--card);box-shadow:inset 0 0 0 100px rgba(242,106,27,.16),inset 0 0 0 1px rgba(242,106,27,.4),0 12px 26px -12px rgba(0,0,0,.55)}
+.wf:has(.wf-pic):hover{border-color:rgba(242,106,27,.45)}
 @media (max-width:620px){.wf-grid{grid-template-columns:1fr}}
 a.wf{text-decoration:none;color:inherit}
 .wf .go{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:16px;color:var(--accent-text)}
@@ -476,13 +783,50 @@ a.wf{text-decoration:none;color:inherit}
 @media (max-width:560px){.sec-list{grid-template-columns:1fr}}
 
 /* results */
-.res-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:24px}
+.res-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch}
 .res{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:36px;display:flex;flex-direction:column;gap:22px;min-width:0}
 .res.main{background:var(--soft)}
+/* client website screenshot in a browser frame */
+.site-shot{position:relative;display:block;margin:-36px -36px 6px;overflow:hidden;border-radius:26px 26px 0 0;border-bottom:1px solid var(--line);background:#0B0E14;text-decoration:none}
+.site-shot .bar{display:flex;align-items:center;gap:7px;padding:11px 16px;background:#1B1E25;border-bottom:1px solid rgba(255,255,255,.08)}
+.site-shot .bar i{width:11px;height:11px;border-radius:50%;background:#FF5F57}
+.site-shot .bar i:nth-child(2){background:#FEBC2E}
+.site-shot .bar i:nth-child(3){background:#28C840}
+.site-shot .url{margin-left:14px;flex:1;max-width:340px;font:500 12.5px/1 var(--f-sans);color:#C9CED8;background:#0F1217;border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 14px}
+.site-shot img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.site-shot:hover img{transform:scale(1.035)}
+.site-shot .live{position:absolute;z-index:1;top:56px;right:16px;display:inline-flex;align-items:center;gap:8px;font:600 12px/1 var(--f-sans);letter-spacing:.04em;text-transform:uppercase;color:#fff;background:rgba(15,18,23,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.15);padding:8px 12px;border-radius:999px}
+.lead-shot{position:relative;display:block;margin:-36px -36px 6px;overflow:hidden;border-radius:26px 26px 0 0;border-bottom:1px solid var(--line);background:#101317}
+.lead-shot .bar{display:flex;align-items:center;gap:7px;padding:11px 16px;background:#1B1E25;border-bottom:1px solid rgba(255,255,255,.08)}
+.lead-shot .bar i{width:11px;height:11px;border-radius:50%;background:#FF5F57}
+.lead-shot .bar i:nth-child(2){background:#FEBC2E}
+.lead-shot .bar i:nth-child(3){background:#28C840}
+.lead-shot .url{margin-left:14px;flex:1;max-width:340px;font:500 12.5px/1 var(--f-sans);color:#C9CED8;background:#0F1217;border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 14px}
+.lead-shot .live{position:absolute;z-index:1;top:56px;right:16px;display:inline-flex;align-items:center;gap:8px;font:600 12px/1 var(--f-sans);letter-spacing:.04em;text-transform:uppercase;color:#fff;background:rgba(15,18,23,.78);border:1px solid rgba(255,255,255,.14);padding:7px 11px;border-radius:999px}
+.lead-shot .live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent-hi);box-shadow:0 0 8px var(--accent-hi)}
+.lr{aspect-ratio:16/10;padding:20px 20px 16px;display:flex;flex-direction:column;gap:12px;color:#F2EEE9;background:radial-gradient(80% 90% at 100% 0%,rgba(242,106,27,.16),transparent 60%)}
+.lr-head{display:flex;flex-direction:column;gap:4px;padding-right:130px}
+.lr-head b{font-size:17px;font-weight:600}
+.lr-head span{font-size:13px;color:#A9B0BC}
+.lr-head em{font-style:normal;color:var(--accent-hi);font-weight:600}
+.lr ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;flex:1;align-content:start}
+.lead-shot .lr li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);font-size:14px}
+.lead-shot .lr li:first-child{border-color:rgba(242,106,27,.4);background:rgba(242,106,27,.08)}
+.lr .src{font:600 11px/1 var(--f-sans);letter-spacing:.03em;padding:6px 8px;border-radius:7px;white-space:nowrap}
+.lr .src.gov{color:#9CC3FF;background:rgba(80,140,255,.14)}
+.lr .src.nd{color:#8EE6A8;background:rgba(76,194,127,.14)}
+.lr .t{min-width:0;display:grid}
+.lr .t b{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lr .t small{font-size:12px;color:#A9B0BC}
+.lr .fit{font:600 17px/1 var(--f-mono);color:var(--accent-hi);text-align:right}
+.lr .fit small{display:block;margin-top:3px;font:500 10px/1 var(--f-sans);letter-spacing:.08em;text-transform:uppercase;color:#8B929D}
+@media (max-width:520px){.lr{aspect-ratio:auto}.lead-shot .lr li:nth-child(n+4){display:none}.lr-head{padding-right:0;margin-top:30px}}
+.site-shot .live::before{content:"";width:7px;height:7px;border-radius:50%;background:#4CC27F;box-shadow:0 0 8px #4CC27F}
+@media (max-width:900px){.site-shot,.lead-shot{margin:-28px -28px 6px}}
 .res .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
 .res .metric{font:600 clamp(44px,5vw,70px)/1 var(--f-sans);letter-spacing:-.04em;color:var(--accent-text);min-width:0}
 .res .metric .ph{font-size:.34em;color:var(--ink);vertical-align:middle}
-.res:not(.main) .metric{font-size:clamp(38px,4vw,54px)}
+.res:not(.main) .metric{font-size:clamp(44px,5vw,70px)}
 .res .metric small{display:block;margin-top:10px;font:500 18px/1.2 var(--f-sans);letter-spacing:0;color:var(--muted)}
 .res .pill{font:600 13px/1 var(--f-sans);letter-spacing:.04em;padding:9px 13px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
 .res h3{font-size:28px;font-weight:600;letter-spacing:-.02em;line-height:1.1}
@@ -604,19 +948,63 @@ thead th.us .bm svg{border-radius:6px}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{padding:0 60px 28px 0;color:var(--muted);font-size:18px;max-width:62ch}
 @media (max-width:900px){.faq-grid{grid-template-columns:1fr;gap:20px}.faq details p{padding-right:0}}
+/* section background photos: tinted with the section's own color so text and cards stay as designed */
+.bgpic{position:relative;isolation:isolate;overflow:hidden;--tint:var(--bg)}
+.bgpic.services,.bgpic.process{--tint:var(--soft)}
+.bgpic.pipe,.bgpic.sec,.bgpic.hero{--tint:var(--night)}
+.bgpic.page-hero.tech{--tint:#0C0A08}
+.bgpic>.bg{position:absolute;inset:0;z-index:-3;background:none}
+.bgpic>.bg img{filter:saturate(.75)}
+.bgpic>.bg::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,var(--top,var(--tint)) 0,color-mix(in srgb,var(--top,var(--tint)) 0%,transparent) var(--fade)),
+  linear-gradient(0deg,var(--bot,var(--tint)) 0,color-mix(in srgb,var(--bot,var(--tint)) 0%,transparent) var(--fade)),
+  linear-gradient(180deg,color-mix(in srgb,var(--tint) 82%,transparent),color-mix(in srgb,var(--tint) 76%,transparent)),
+  linear-gradient(90deg,color-mix(in srgb,var(--tint) 45%,transparent),transparent 50%,color-mix(in srgb,var(--tint) 35%,transparent))}
+.bgpic.page-hero.tech::before,.bgpic.page-hero.tech::after,.bgpic.pipe::before{z-index:-2}
+/* looping background video (Our Work) */
+.bgpic>.bg-video{background:#13100D url("assets/results-poster.jpg") center/cover no-repeat}
+.bgpic>.bg-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.05)}
+#results>.bg::after{background:
+  linear-gradient(180deg,var(--tint) 0,color-mix(in srgb,var(--tint) 0%,transparent) var(--fade)),
+  linear-gradient(0deg,var(--night) 0,color-mix(in srgb,var(--night) 0%,transparent) var(--fade)),
+  linear-gradient(180deg,color-mix(in srgb,var(--tint) 72%,transparent) 0%,color-mix(in srgb,var(--tint) 40%,transparent) 38%,color-mix(in srgb,var(--tint) 55%,transparent) 100%),
+  linear-gradient(90deg,color-mix(in srgb,var(--tint) 55%,transparent),transparent 60%)}
+/* FAQ on a photo background */
+.faq-bg{position:relative;isolation:isolate;color:var(--on-night);padding-block:120px}
+.faq-bg>.photo{position:absolute;inset:0;z-index:-2}
+.faq-bg>.photo img{object-position:center 45%}
+.faq-bg::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(15,12,9,.9) 0%,rgba(15,12,9,.72) 40%,rgba(15,12,9,.86) 100%),linear-gradient(180deg,rgba(15,12,9,.4) 0%,transparent 30%,rgba(15,12,9,.7) 85%,#0F0C09 100%)}
+.faq-head{position:sticky;top:120px}
+.faq-head h2{color:#fff}
+.faq-head p{margin-top:18px;font-size:18px;line-height:1.55;max-width:34ch;color:var(--on-night-muted)}
+.faq-ask{display:inline-grid;gap:6px;margin-top:28px;padding:16px 20px;border-radius:18px;text-decoration:none;color:#fff;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:border-color .25s,background .25s}
+.faq-ask small{font:600 12px/1 var(--f-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent-hi)}
+.faq-ask b{display:flex;align-items:center;gap:8px;font-size:18px;font-weight:600}
+.faq-ask svg{transition:transform .2s}
+.faq-ask:hover{border-color:rgba(242,106,27,.5);background:rgba(242,106,27,.1)}
+.faq-ask:hover svg{transform:translateX(4px)}
+.faq-bg .faq-grid>div:last-child{padding:12px 32px;border-radius:26px;background:rgba(20,16,12,.55);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+.faq-bg details{border-color:rgba(255,255,255,.1)!important}
+.faq-bg details:first-of-type{border-top:0!important}
+.faq-bg details:last-of-type{border-bottom:0!important}
+.faq-bg summary{color:#fff;transition:color .2s}
+.faq-bg summary:hover{color:var(--accent-hi)}
+.faq-bg details p{color:var(--on-night-muted)}
+@media (max-width:900px){.faq-bg{padding-block:84px}.faq-head{position:static}.faq-bg .faq-grid>div:last-child{padding:4px 20px}}
 
 /* closing */
 .close{position:relative;color:var(--on-night);isolation:isolate;padding-block:0}
 .close>.photo{position:absolute;inset:0;z-index:-2}
-.close::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(15,12,9,.95) 0%,rgba(15,12,9,.82) 55%,rgba(15,12,9,.6) 100%)}
-.close .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:56px;align-items:end;padding-block:120px}
+.close>.photo img{object-position:center 45%}
+.close::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(15,12,9,.72) 0%,rgba(15,12,9,.35) 55%,rgba(15,12,9,.1) 100%),linear-gradient(180deg,rgba(15,12,9,.86) 0%,rgba(15,12,9,.55) 30%,rgba(15,12,9,.45) 60%,rgba(15,12,9,.92) 100%)}
+.close .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:56px;align-items:end;padding-block:80px}
 .close h2{font-size:clamp(44px,6.4vw,94px);font-weight:600;line-height:.98;letter-spacing:-.045em}
 .close p{font-size:22px;margin-top:24px;max-width:42ch;color:var(--on-night-muted)}
 .close .side{display:grid;gap:14px}
 .cline{display:grid;gap:6px;padding:18px 22px;border-radius:18px;background:rgba(255,255,255,.07);border:1px solid var(--night-line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .cline small{font:600 12px/1 var(--f-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
 .cline b{font-size:19px;font-weight:600;overflow-wrap:anywhere;user-select:all}
-@media (max-width:900px){.close .wrap{grid-template-columns:1fr;padding-block:84px}}
+@media (max-width:900px){.close .wrap{grid-template-columns:1fr;padding-block:60px}}
 
 /* footer */
 footer{background:var(--night);color:var(--on-night-muted)}
@@ -641,6 +1029,35 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 @media (prefers-reduced-motion:reduce){.lh-visual path{stroke-dashoffset:0}.track{width:auto}.set{flex-wrap:wrap;justify-content:center;padding:0 16px}.set+.set{display:none}}
+/* ===== seamless joins: every photo section fades into the colour of its neighbours ===== */
+:root{--fade:110px}
+@media (max-width:760px){:root{--fade:72px}}
+/* home */
+#problem{--top:var(--night);--bot:var(--soft)}
+#explore{--bot:var(--night)}
+.home-hero{background:var(--night)}
+.home-hero>.photo{-webkit-mask-image:linear-gradient(180deg,#000 calc(100% - 160px),transparent);mask-image:linear-gradient(180deg,#000 calc(100% - 160px),transparent)}
+/* how it works */
+#how{--bot:var(--night)}
+#how-demo{--top:var(--night);--bot:var(--night)}
+#process{--top:var(--night);--bot:var(--night)}
+/* private AI */
+#security{--top:var(--night);--bot:var(--night)}
+#why{--top:var(--night);--bot:var(--night)}
+/* our work */
+#results{--bot:var(--night)}
+/* plain sections that sit right above a dark photo section fade into it */
+#industries,#private-ai,#about{background-image:linear-gradient(180deg,transparent calc(100% - var(--fade)),var(--night))}
+/* FAQ: comes in from the About colour, leaves in the closing photo's colour */
+.faq-bg::before{background:
+  linear-gradient(180deg,var(--night) 0,rgba(19,16,13,0) var(--fade)),
+  linear-gradient(0deg,var(--night) 0,rgba(19,16,13,0) var(--fade)),
+  linear-gradient(90deg,rgba(15,12,9,.9) 0%,rgba(15,12,9,.72) 40%,rgba(15,12,9,.86) 100%)}
+/* closing photo starts exactly on the colour above it */
+.close::before{background:
+  linear-gradient(180deg,var(--night) 0,rgba(19,16,13,0) var(--fade)),
+  linear-gradient(90deg,rgba(15,12,9,.72) 0%,rgba(15,12,9,.35) 55%,rgba(15,12,9,.1) 100%),
+  linear-gradient(180deg,rgba(15,12,9,.6) 0%,rgba(15,12,9,.45) 60%,rgba(15,12,9,.92) 100%)}
 </style>
 </head>
 <body>
@@ -671,6 +1088,7 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
 <div class="util">
   <div class="wrap">
     <span class="left"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Locally owned on <b>Long Island, NY</b></span></span>
+    <div class="areas" aria-label="Areas we serve"><span class="areas-lbl">Serving</span><div class="areas-run"><div class="areas-move"><ul><li><b>Nassau County</b></li><li>Hempstead</li><li>Garden City</li><li>Mineola</li><li>Hicksville</li><li>Levittown</li><li>Massapequa</li><li>Freeport</li><li>Valley Stream</li><li>Rockville Centre</li><li>Long Beach</li><li>Great Neck</li><li>Manhasset</li><li>Oyster Bay</li><li>Syosset</li><li>Westbury</li><li>Glen Cove</li><li>Bethpage</li><li>Plainview</li><li><b>Suffolk County</b></li><li>Melville</li><li>Huntington</li><li>Commack</li><li>Smithtown</li><li>Hauppauge</li><li>Islip</li><li>Bay Shore</li><li>Babylon</li><li>Lindenhurst</li><li>Deer Park</li><li>Brentwood</li><li>Ronkonkoma</li><li>Patchogue</li><li>Stony Brook</li><li>Port Jefferson</li><li>Riverhead</li><li>Southampton</li><li>East Hampton</li></ul></div></div></div>
     <span class="right"><span>Mon–Fri, 8am–6pm</span><a href="tel:+16315783517">(631) 578-3517</a></span>
   </div>
 </div>
@@ -679,18 +1097,17 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
   <div class="wrap nav">
     <a class="brand" href="#home" aria-label="JS Digital Co. home">
       <svg width="46" height="46" aria-hidden="true"><use href="#mark"/></svg>
-      <span class="wm"><b>JS Digital <span>Co.</span></b><small>AI · Azure · Automation</small></span>
+      <span class="wm"><b>JS Digital <span>Co.</span></b><small>Websites · Automation · AI</small></span>
     </a>
     <ul>
       <li><a href="#home">Home</a></li>
       <li><a href="#services">Services</a></li>
+      <li><a href="#results">Our Work</a></li>
       <li><a href="#how">How It Works</a></li>
       <li><a href="#private-ai">Private AI</a></li>
-      <li><a href="#results">Results</a></li>
       <li><a href="#about">About</a></li>
     </ul>
     <div class="right">
-      <a class="tel" href="tel:+16315783517">(631) 578-3517</a>
       <a class="btn btn-primary" href="#assess">Free Consultation</a>
     </div>
   </div>
@@ -710,17 +1127,17 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
       <div class="hh-copy">
         <span class="kicker">For Long Island businesses</span>
         <h1>Work smarter. <span class="hl">Get found.</span> Run secure.</h1>
-        <p class="sub">AI automation, premium websites, digital marketing and Microsoft Azure environments — built by one local partner.</p>
+        <p class="sub">Custom, mobile-first websites for Long Island businesses, connected to automations that handle every new lead. Private AI and Microsoft 365 setup when you need it.</p>
         <div class="ctas">
           <a class="btn btn-primary" href="#assess">Book a Free Consultation <svg width="20" height="20" aria-hidden="true"><use href="#arr"/></svg></a>
-          <a class="btn btn-ghost" href="#services">Explore services</a>
+          <a class="btn btn-ghost" href="#results">See our work</a>
         </div>
       </div>
       <ul class="hh-list" aria-label="What we do">
-        <li><svg width="20" height="20" aria-hidden="true"><use href="#chk"/></svg>AI Automation</li>
         <li><svg width="20" height="20" aria-hidden="true"><use href="#chk"/></svg>Website Builds</li>
         <li><svg width="20" height="20" aria-hidden="true"><use href="#chk"/></svg>Digital Marketing</li>
-        <li><svg width="20" height="20" aria-hidden="true"><use href="#chk"/></svg>Azure Environments</li>
+        <li><svg width="20" height="20" aria-hidden="true"><use href="#chk"/></svg>Automation</li>
+        <li><svg width="20" height="20" aria-hidden="true"><use href="#chk"/></svg>Private AI &amp; M365</li>
       </ul>
     </div>
   </div>
@@ -730,15 +1147,15 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
     <div class="wrap">
       <div class="cx">
         <span class="kicker">Free consultation</span>
-        <h2>Find out what you can automate.</h2>
-        <p class="lede">30 minutes, no pressure. We map where your team's hours go, what's safe to automate first, and whether your website is pulling its weight.</p>
+        <h2>Let's talk about your business.</h2>
+        <p class="lede">A relaxed 30-minute call, no pressure and no jargon. Tell us what's working, what's slowing you down, and where you want to grow. You'll get honest advice on what would help most, even if the answer is to keep things simple.</p>
         <div class="founder">
             <img src="data:image/jpeg;base64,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" alt="Jorge Samaniego, founder of JS Digital Co." width="56" height="56">
             <p><b>Jorge Samaniego, Founder.</b> Software engineer who builds AI and Azure systems. You work with me directly.</p>
           </div>
       </div>
 
-        <form class="panel" id="assess" novalidate>
+        <form class="panel lead" id="assess" data-source="Home page" novalidate>
           <h2>Book your free consultation</h2>
           <p class="note">Tell us a little about your business. Jorge will reach out to set a time.</p>
           <div class="fgrid">
@@ -749,10 +1166,10 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
             <div class="field full"><label for="need">What do you need help with?</label>
               <select id="need" name="need" required>
                 <option value="">Select one</option>
+                <option>A new website or redesign</option>
                 <option>Automating manual work</option>
                 <option>A private AI for our business data</option>
                 <option>Microsoft 365, security &amp; device setup</option>
-                <option>Website &amp; marketing package</option>
                 <option>Not sure yet</option>
               </select></div>
             <div class="field full"><label for="size">Team size</label>
@@ -770,28 +1187,30 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
 
 
   <!-- PROBLEM -->
-  <section id="problem">
+  <section id="problem" class="bgpic">
+    <div class="bg photo" aria-hidden="true"><img src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b?auto=format&fit=crop&w=2000&q=60" alt="" loading="lazy"></div>
     <div class="wrap split">
-      <div class="pic photo"><img src="https://images.unsplash.com/photo-1774352724311-ba2694681e83?auto=format&fit=crop&w=1200&q=70" alt="A messy stack of papers and files" loading="lazy"><p class="tagline">Every one of these tasks is work a computer can do.</p></div>
+      <div class="pic photo"><img src="https://images.unsplash.com/photo-1774352724311-ba2694681e83?auto=format&fit=crop&w=1200&q=70" alt="A messy stack of papers and files" loading="lazy"><p class="tagline">Every one of these has a fix.</p></div>
       <div>
         <div class="head" style="margin-bottom:0">
           <span class="kicker">The problem</span>
-          <h2>Your Team Is Doing a Computer's Job.</h2>
-          <p>Copying info between emails, spreadsheets, and apps. Digging through folders for an old quote. Building the same report every Friday. It eats hours, and mistakes slip through.</p>
+          <h2>Customers Can't Find You, or Can't Reach You.</h2>
+          <p>An outdated site, or none at all. Missing from Google Maps. Leads buried in your inbox while you're on a job. Every one of those costs you customers.</p>
         </div>
         <div class="tasks">
-          <div><s>Retyping leads from email into a spreadsheet</s><em>Automated</em></div>
-          <div><s>Searching old files for a past job or price</s><em>Ask your AI</em></div>
+          <div><s>No website, or one that breaks on phones</s><em>Custom site</em></div>
+          <div><s>Not showing up on Google Maps</s><em>Google profile</em></div>
+          <div><s>Great reviews nobody sees</s><em>Live reviews</em></div>
+          <div><s>Leads sitting unanswered in your inbox</s><em>Automated</em></div>
           <div><s>Writing the same quote from scratch</s><em>Drafted by AI</em></div>
-          <div><s>Remembering to follow up with customers</s><em>Automated</em></div>
-          <div><s>Pulling numbers together for the weekly report</s><em>Automated</em></div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- EXPLORE -->
-  <section id="explore" class="services">
+  <section id="explore" class="services bgpic">
+    <div class="bg photo" aria-hidden="true"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=2000&q=60" alt="" loading="lazy"></div>
     <div class="wrap">
       <div class="head">
         <span class="kicker">Explore</span>
@@ -799,10 +1218,10 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
         <p>Everything is split into short pages. Jump to what matters to you.</p>
       </div>
       <div class="wf-grid xp">
-        <a class="wf" href="#services"><span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#spark"/></svg></span><h3>What we build</h3><p>Workflow automation, private AI, and secure Microsoft 365 setups.</p><span class="go">Services <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></span></a>
+        <a class="wf" href="#services"><span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#spark"/></svg></span><h3>What we build</h3><p>Custom websites first, plus automation, private AI, and Microsoft 365 setups.</p><span class="go">Services <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></span></a>
+        <a class="wf" href="#results"><span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#user"/></svg></span><h3>Our work</h3><p>Websites and automations we built for Rick's Clean Whips and JR Construction Paving.</p><span class="go">Our Work <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></span></a>
         <a class="wf" href="#how"><span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#list"/></svg></span><h3>Click through an automation</h3><p>Follow a real lead from first email to approved quote, one step at a time.</p><span class="go">How It Works <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></span></a>
         <a class="wf" href="#private-ai"><span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#db"/></svg></span><h3>Try the AI chat demo</h3><p>Ask questions about a sample company's jobs, prices, and customers.</p><span class="go">Private AI <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></span></a>
-        <a class="wf" href="#results"><span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#user"/></svg></span><h3>Real local businesses</h3><p>See what we built with Rick's Clean Whips and JR Construction Paving.</p><span class="go">Results <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></span></a>
       </div>
     </div>
   </section>
@@ -827,9 +1246,9 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
     </div>
     <div class="wrap">
       <div class="lh-copy">
-        <span class="lh-kicker">Automation · Private AI · Microsoft 365</span>
+        <span class="lh-kicker">Websites · Automation · Private AI · Microsoft 365</span>
         <h1>Your Business Comes First. <span class="hl">The Tech Follows.</span></h1>
-        <p>From taking busywork off your plate to a private AI that knows your jobs and customers, we recommend what fits your goals, your budget, and the way you already work.</p>
+        <p>It starts with a website that brings in customers. From there, we can take the busywork off your plate, all the way up to a private AI that knows your jobs and customers.</p>
         <div class="ctas">
           <a class="btn btn-primary" href="#assess">Book a Free Consultation <svg width="20" height="20" aria-hidden="true"><use href="#arr"/></svg></a>
           <a class="btn btn-ghost" href="#services-list">See What We Build</a>
@@ -849,12 +1268,29 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
     <div class="wrap">
       <div class="head">
         <span class="kicker">Services</span>
-        <h2>Automation &amp; Secure AI Consulting.</h2>
-        <p>We start with advice, then build it for you. Every project runs on Microsoft Azure with security built in from the start.</p>
+        <h2>Websites First. Automation Behind Them.</h2>
+        <p>We build your website, then connect it to automations so new leads get handled. Private AI and Microsoft 365 are there when you're ready.</p>
       </div>
+      <div class="pkg">
+        <div class="pic photo"><img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=1100&q=70" alt="A laptop showing site analytics next to a monitor displaying a business website" loading="lazy"></div>
+        <div class="body">
+          <span class="tag">Core service</span>
+          <h3>Custom Websites &amp; Local Marketing</h3>
+          <p>A fast, custom website built for your business and your customers, set up to show up on Google, and connected to your automations so every new lead is handled automatically.</p>
+          <ul>
+            <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Custom business website</li>
+            <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Google Business Profile</li>
+            <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Live Google reviews</li>
+            <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Leads flow into your automations</li>
+          </ul>
+          <a class="btn btn-primary" href="#talk-website">Get a Website Quote</a>
+        </div>
+      </div>
+
       <div class="svc-grid">
         <article class="svc dark">
-          <div class="row"><span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#spark"/></svg></span><span class="tag">Core service</span></div>
+          <div class="svc-pic photo"><img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=900&q=70" alt="A hand arranging a workflow map of connected cards on a whiteboard" loading="lazy"></div>
+          <div class="row"><span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#spark"/></svg></span><span class="tag">Automation</span></div>
           <h3>Workflow Automation</h3>
           <p>We find the repetitive work in your business and build automations that do it for you, connected to the tools you already use.</p>
           <ul>
@@ -862,8 +1298,10 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
             <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Power Automate &amp; Azure workflows</li>
             <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Monitoring &amp; monthly tune-ups</li>
           </ul>
+          <a class="btn btn-ghost" href="#talk-automation">Talk to us about automation <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a>
         </article>
         <article class="svc">
+          <div class="svc-pic photo"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=70" alt="A glowing 3D rendering of the letters AI" loading="lazy"></div>
           <div class="row"><span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#db"/></svg></span><span class="tag">Private AI</span></div>
           <h3>Secure AI Database in Azure</h3>
           <p>We load your documents, quotes, and records into a private AI that lives in your Azure account. Your team asks questions and gets answers with sources.</p>
@@ -872,9 +1310,11 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
             <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Access limited by role</li>
             <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Answers cite the source file</li>
           </ul>
+          <a class="btn btn-ghost" href="#talk-ai">Ask about a private AI <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a>
         </article>
         <article class="svc">
-          <span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#shield"/></svg></span>
+          <div class="svc-pic photo"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=900&q=70" alt="Someone working on a laptop while holding a phone" loading="lazy"></div>
+          <div class="row"><span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#shield"/></svg></span><span class="tag">Microsoft 365</span></div>
           <h3>Microsoft 365, Security &amp; Devices</h3>
           <p>We set up or tighten your Microsoft cloud and get your team's laptops and phones deployed, secured, and managed from one place.</p>
           <ul>
@@ -882,23 +1322,8 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
             <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Least-access permissions</li>
             <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Device deployment &amp; management (Intune)</li>
           </ul>
+          <a class="btn btn-ghost" href="#talk-m365">Get help with Microsoft 365 <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></a>
         </article>
-      </div>
-
-      <div class="pkg">
-        <div class="pic photo"><img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=1100&q=70" alt="A laptop showing site analytics next to a monitor displaying a business website" loading="lazy"></div>
-        <div class="body">
-          <span class="tag">Add-on package</span>
-          <h3>Website &amp; Marketing Package</h3>
-          <p>Need customers to find you too? We bundle a fast business website with local marketing, and connect it straight into your automations so every new lead is handled automatically.</p>
-          <ul>
-            <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Custom business website</li>
-            <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Google Business Profile</li>
-            <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Live Google reviews</li>
-            <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Leads flow into your automations</li>
-          </ul>
-          <a class="btn btn-ghost" href="#assess">Ask About the Package</a>
-        </div>
       </div>
     </div>
   </section>
@@ -912,12 +1337,12 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
         <p>Every business is different. These are the jobs we're asked to automate most.</p>
       </div>
       <div class="wf-grid">
-        <article class="wf"><span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#mail"/></svg></span><h3>Lead intake &amp; follow-up</h3><p>New inquiries from email and web forms are read, sorted, and logged, and the customer gets a reply right away.</p><p class="flow">Email/form <b>→</b> AI sorts <b>→</b> CRM <b>→</b> auto-reply</p></article>
-        <article class="wf"><span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#list"/></svg></span><h3>Quotes &amp; invoices</h3><p>AI drafts quotes and invoices from job details. You review and approve before anything goes out.</p><p class="flow">Job details <b>→</b> AI draft <b>→</b> your approval <b>→</b> sent</p></article>
-        <article class="wf"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h3>Scheduling &amp; reminders</h3><p>Appointments land on the calendar, crews get notified, and customers get reminders without anyone typing them.</p><p class="flow">Booking <b>→</b> calendar <b>→</b> Teams <b>→</b> reminder</p></article>
-        <article class="wf"><span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#doc"/></svg></span><h3>Document processing</h3><p>AI pulls the key details out of PDFs, receipts, and forms, and puts them where they belong.</p><p class="flow">PDF/photo <b>→</b> AI extracts <b>→</b> Excel/SharePoint</p></article>
-        <article class="wf"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>Automatic reports</h3><p>The numbers you check every week are gathered and summarized in plain English, in your inbox every Monday.</p><p class="flow">Your data <b>→</b> AI summary <b>→</b> inbox</p></article>
-        <article class="wf"><span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#globe"/></svg></span><h3>Finding new work</h3><p>A bot watches public sites for jobs that fit your business, filters out the junk, and sends you the good ones.</p><p class="flow">Public sources <b>→</b> AI filter <b>→</b> weekly list</p></article>
+        <article class="wf"><div class="wf-pic photo"><img src="https://images.unsplash.com/photo-1596526131083-e8c633c948d2?auto=format&fit=crop&w=700&q=70" alt="A phone mail app showing new message notifications" loading="lazy"></div><span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#mail"/></svg></span><h3>Lead intake &amp; follow-up</h3><p>New inquiries from email and web forms are read, sorted, and logged, and the customer gets a reply right away.</p><ol class="flow" aria-label="How it flows"><li>Email/form</li><li class="ai">AI sorts</li><li>CRM</li><li class="end">Auto-reply</li></ol></article>
+        <article class="wf"><div class="wf-pic photo"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=700&q=70" alt="Tax forms, receipts, and a calculator spread on a desk" loading="lazy"></div><span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#list"/></svg></span><h3>Quotes &amp; invoices</h3><p>AI drafts quotes and invoices from job details. You review and approve before anything goes out.</p><ol class="flow" aria-label="How it flows"><li>Job details</li><li class="ai">AI draft</li><li>Your approval</li><li class="end">Sent</li></ol></article>
+        <article class="wf"><div class="wf-pic photo"><img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=700&q=70" alt="A paper calendar planner next to a cup of coffee" loading="lazy"></div><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h3>Scheduling &amp; reminders</h3><p>Appointments land on the calendar, crews get notified, and customers get reminders without anyone typing them.</p><ol class="flow" aria-label="How it flows"><li>Booking</li><li>Calendar</li><li>Teams</li><li class="end">Reminder</li></ol></article>
+        <article class="wf"><div class="wf-pic photo"><img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=70" alt="A hand writing notes on paperwork" loading="lazy"></div><span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#doc"/></svg></span><h3>Document processing</h3><p>AI pulls the key details out of PDFs, receipts, and forms, and puts them where they belong.</p><ol class="flow" aria-label="How it flows"><li>PDF/photo</li><li class="ai">AI extracts</li><li class="end">Excel/SharePoint</li></ol></article>
+        <article class="wf"><div class="wf-pic photo"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=70" alt="A screen showing a business analytics dashboard" loading="lazy"></div><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>Automatic reports</h3><p>The numbers you check every week are gathered and summarized in plain English, in your inbox every Monday.</p><ol class="flow" aria-label="How it flows"><li>Your data</li><li class="ai">AI summary</li><li class="end">Inbox</li></ol></article>
+        <article class="wf"><div class="wf-pic photo"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="Two people pointing at a laptop screen" loading="lazy"></div><span class="ic"><svg width="26" height="26" aria-hidden="true"><use href="#globe"/></svg></span><h3>Finding new work</h3><p>A bot watches public sites for jobs that fit your business, filters out the junk, and sends you the good ones.</p><ol class="flow" aria-label="How it flows"><li>Public sources</li><li class="ai">AI filter</li><li class="end">Weekly list</li></ol></article>
       </div>
     </div>
   </section>
@@ -928,25 +1353,88 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
       <div class="head">
         <span class="kicker">Who we help</span>
         <h2>Built for Busy Local Businesses.</h2>
-        <p>If your team spends hours on the same tasks every week, there's something we can automate.</p>
+        <p>Whether you need your first website or a better one, plus less busywork behind it.</p>
       </div>
       <div class="trades">
-        <div class="trade photo"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=70" alt="Construction crew in safety vests" loading="lazy"><span class="lbl"><b>Construction &amp; Paving</b><small>Bid finding, quotes, job tracking</small></span></div>
-        <div class="trade photo"><img src="https://images.unsplash.com/photo-1734303023491-db8037a21f09?auto=format&fit=crop&w=900&q=70" alt="Landscaper mowing a lawn" loading="lazy"><span class="lbl"><b>Landscaping &amp; Home Services</b><small>Scheduling, reminders, follow-ups</small></span></div>
-        <div class="trade photo"><img src="https://images.unsplash.com/photo-1560264280-88b68371db39?auto=format&fit=crop&w=900&q=70" alt="Staff working at desks in an open office" loading="lazy"><span class="lbl"><b>Professional Offices</b><small>Document processing, intake, private AI</small></span></div>
-        <div class="trade photo"><img src="https://images.unsplash.com/photo-1773430272653-375174373c4f?auto=format&fit=crop&w=900&q=70" alt="Workers building a wooden deck" loading="lazy"><span class="lbl"><b>Contractors &amp; Crews</b><small>Dispatch, timesheets, job updates</small></span></div>
-        <div class="trade photo"><img src="https://images.unsplash.com/photo-1632823469850-2f77dd9c7f93?auto=format&fit=crop&w=900&q=70" alt="Detailer waxing the hood of a car" loading="lazy"><span class="lbl"><b>Auto Services</b><small>Booking, reviews, customer texts</small></span></div>
-        <div class="trade photo"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=70" alt="Person writing on paperwork" loading="lazy"><span class="lbl"><b>Small Teams</b><small>Anyone buried in admin work</small></span></div>
+        <div class="trade photo"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=70" alt="Construction crew in safety vests" loading="lazy"><span class="lbl"><b>Construction &amp; Paving</b><small>Project galleries, bid finding, quotes</small></span></div>
+        <div class="trade photo"><img src="https://images.unsplash.com/photo-1734303023491-db8037a21f09?auto=format&fit=crop&w=900&q=70" alt="Landscaper mowing a lawn" loading="lazy"><span class="lbl"><b>Landscaping &amp; Home Services</b><small>Estimate forms, scheduling, reminders</small></span></div>
+        <div class="trade photo"><img src="https://images.unsplash.com/photo-1560264280-88b68371db39?auto=format&fit=crop&w=900&q=70" alt="Staff working at desks in an open office" loading="lazy"><span class="lbl"><b>Professional Offices</b><small>Professional sites, intake, private AI</small></span></div>
+        <div class="trade photo"><img src="https://images.unsplash.com/photo-1773430272653-375174373c4f?auto=format&fit=crop&w=900&q=70" alt="Workers building a wooden deck" loading="lazy"><span class="lbl"><b>Contractors &amp; Crews</b><small>Before &amp; after galleries, dispatch</small></span></div>
+        <div class="trade photo"><img src="https://images.unsplash.com/photo-1632823469850-2f77dd9c7f93?auto=format&fit=crop&w=900&q=70" alt="Detailer waxing the hood of a car" loading="lazy"><span class="lbl"><b>Auto Services</b><small>Booking sites, reviews, customer texts</small></span></div>
+        <div class="trade photo"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=70" alt="Person writing on paperwork" loading="lazy"><span class="lbl"><b>Small Teams</b><small>A real web presence, less admin</small></span></div>
       </div>
     </div>
   </section>
 
-  <div class="pager"><div class="wrap"><a class="next-page" href="#how"><span><small>Next</small><b>How It Works</b></span><i><svg width="24" height="24" aria-hidden="true"><use href="#arr"/></svg></i></a></div></div>
+  <div class="pager"><div class="wrap"><a class="next-page" href="#results"><span><small>Next</small><b>Our Work</b></span><i><svg width="24" height="24" aria-hidden="true"><use href="#arr"/></svg></i></a></div></div>
+  </div>
+
+  <!-- UNLISTED CONSULTATION PAGES: only reachable from their buttons (website package and the three service cards). -->
+  <div class="view" data-view="talk-website" hidden>
+  <section class="consult talk" id="talk-website">
+    <div class="wrap">
+      <div class="cx">
+        <a class="talk-back" href="#services-list">← Back to services</a>
+        <span class="kicker">Website consultation</span>
+        <h2>Let's plan your new website.</h2>
+        <p class="lede">30 minutes, no pressure. We'll look at your current site (or the one you need), how customers find you today, and what a new site should do for your business.</p>
+        <ul class="talk-points"><li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>What your customers need to see before they call</li><li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>How to show up on Google and Google Maps</li><li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Pages, features, and a clear price before any work starts</li></ul>
+        <div data-founder></div>
+      </div>
+      <div data-form-slot data-need="A new website or redesign" data-title="Get your free website consultation" data-source="Website page"></div>
+    </div>
+  </section>
+  </div>
+  <div class="view" data-view="talk-automation" hidden>
+  <section class="consult talk" id="talk-automation">
+    <div class="wrap">
+      <div class="cx">
+        <a class="talk-back" href="#services-list">← Back to services</a>
+        <span class="kicker">Automation consultation</span>
+        <h2>Let's take the busywork off your plate.</h2>
+        <p class="lede">30 minutes, no pressure. Tell us which tasks eat up your week, and we'll show you what's safe to automate first and how much time it could give back.</p>
+        <ul class="talk-points"><li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Where your team's hours actually go</li><li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Which tasks to automate first, and which to leave alone</li><li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>How it connects to the tools you already use</li></ul>
+        <div data-founder></div>
+      </div>
+      <div data-form-slot data-need="Automating manual work" data-title="Get your free automation consultation" data-source="Automation page"></div>
+    </div>
+  </section>
+  </div>
+  <div class="view" data-view="talk-ai" hidden>
+  <section class="consult talk" id="talk-ai">
+    <div class="wrap">
+      <div class="cx">
+        <a class="talk-back" href="#services-list">← Back to services</a>
+        <span class="kicker">Private AI consultation</span>
+        <h2>Let's build an AI that knows your business.</h2>
+        <p class="lede">30 minutes, no pressure. We'll talk through the documents and records your team digs through, and how a private AI in your own Microsoft account could answer those questions in seconds.</p>
+        <ul class="talk-points"><li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Which files and records it would learn from</li><li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Who on your team should have access</li><li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>How your data stays private in your own account</li></ul>
+        <div data-founder></div>
+      </div>
+      <div data-form-slot data-need="A private AI for our business data" data-title="Get your free private AI consultation" data-source="Private AI page"></div>
+    </div>
+  </section>
+  </div>
+  <div class="view" data-view="talk-m365" hidden>
+  <section class="consult talk" id="talk-m365">
+    <div class="wrap">
+      <div class="cx">
+        <a class="talk-back" href="#services-list">← Back to services</a>
+        <span class="kicker">Microsoft 365 consultation</span>
+        <h2>Let's get your Microsoft 365 and devices in shape.</h2>
+        <p class="lede">30 minutes, no pressure. We'll review how your team signs in, who can access what, and how your laptops and phones are set up, then show you what to tighten first.</p>
+        <ul class="talk-points"><li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Sign-in security and multi-factor setup</li><li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Who can see and share your files</li><li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Setting up and managing laptops and phones</li></ul>
+        <div data-founder></div>
+      </div>
+      <div data-form-slot data-need="Microsoft 365, security &amp; device setup" data-title="Get your free Microsoft 365 consultation" data-source="Microsoft 365 page"></div>
+    </div>
+  </section>
   </div>
 
   <div class="view" data-view="how">
   <!-- HOW HERO -->
-  <div class="hero page-hero tech" id="how">
+  <div class="hero page-hero tech bgpic" id="how">
+    <div class="bg photo" aria-hidden="true"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=2000&q=60" alt="" loading="lazy"></div>
     <svg class="traces" viewBox="0 0 1400 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <g>
         <path d="M1400 120H1190q-20 0-20 20v90"/>
@@ -1009,7 +1497,8 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
   </div>
 
   <!-- PIPELINE -->
-  <section id="how-demo" class="pipe">
+  <section id="how-demo" class="pipe bgpic">
+    <div class="bg photo" aria-hidden="true"><img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=2000&q=60" alt="" loading="lazy"></div>
     <div class="wrap">
       <div class="head">
         <span class="kicker">Example run</span>
@@ -1059,7 +1548,8 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
   </section>
 
   <!-- PROCESS -->
-  <section id="process" class="process">
+  <section id="process" class="process bgpic">
+    <div class="bg photo" aria-hidden="true"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=2000&q=60" alt="" loading="lazy"></div>
     <div class="wrap">
       <div class="head">
         <span class="kicker">Getting started</span>
@@ -1082,12 +1572,19 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
   <section id="private-ai">
     <div class="wrap kb-grid">
       <div class="chat" id="chat" aria-label="Demo of a private AI assistant that answers from company files">
-        <div class="top"><b><i><svg width="16" height="16" aria-hidden="true"><use href="#spark"/></svg></i>Your Company AI</b><span><svg width="12" height="12" aria-hidden="true"><use href="#lock"/></svg>Private · your Azure</span></div>
+        <div class="win"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><b><i><svg width="16" height="16" aria-hidden="true"><use href="#spark"/></svg></i>Company AI</b><span class="secure"><svg width="12" height="12" aria-hidden="true"><use href="#lock"/></svg>Private · your Azure</span></div>
+        <div class="chat-body">
+          <aside class="srcs" aria-label="Connected sources (sample)"><small>Connected sources</small><ul><li><svg width="14" height="14" aria-hidden="true"><use href="#list"/></svg><span>Jobs_2025.xlsx</span></li><li><svg width="14" height="14" aria-hidden="true"><use href="#doc"/></svg><span>Price_Sheet_v3.pdf</span></li><li><svg width="14" height="14" aria-hidden="true"><use href="#doc"/></svg><span>Quotes · 142 files</span></li><li><svg width="14" height="14" aria-hidden="true"><use href="#mail"/></svg><span>Outlook: Sent Quotes</span></li><li><svg width="14" height="14" aria-hidden="true"><use href="#list"/></svg><span>CRM_Leads.xlsx</span></li></ul><p class="sync"><i></i>Indexed · up to date</p></aside>
+          <div class="pane">
         <div class="feed" id="feed" aria-live="polite">
           <div class="msg a">Hi! I've read this company's quotes, job records, and emails. Ask me about past jobs, prices, or customers.</div>
+          <div class="msg q">What do we usually charge for sealcoating?</div>
+          <div class="msg a">Across 14 jobs this year, sealcoating averaged <b>$0.32 per sq ft</b> with a <b>$350 minimum</b>. Jobs over 2,000 sq ft got a 10% discount.<div class="src"><span><svg width="12" height="12" aria-hidden="true"><use href="#doc"/></svg>Jobs_2025.xlsx</span><span><svg width="12" height="12" aria-hidden="true"><use href="#doc"/></svg>Price_Sheet_v3.pdf</span></div></div>
         </div>
         <div class="sugg" id="sugg"></div>
         <form class="input" id="ask"><input id="askIn" placeholder="Ask about your jobs, customers, or documents…" aria-label="Ask the company AI a question" autocomplete="off"><button type="submit" aria-label="Send"><svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></button></form>
+          </div>
+        </div>
         <p class="ex">Live demo · sample company data</p>
       </div>
       <div>
@@ -1101,12 +1598,25 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
           <div><span class="ic"><svg width="22" height="22" aria-hidden="true"><use href="#lock"/></svg></span><div><h3>Only the right people see it</h3><p>Sign-in with your Microsoft accounts. Staff only see what their role allows.</p></div></div>
           <div><span class="ic"><svg width="22" height="22" aria-hidden="true"><use href="#doc"/></svg></span><div><h3>Answers show their source</h3><p>Every answer links to the file it came from, so you can check it.</p></div></div>
         </div>
+        <div class="kb-cta"><a class="btn btn-primary" href="#talk-ai">Ask About a Private AI <svg width="20" height="20" aria-hidden="true"><use href="#arr"/></svg></a><span>Free 30-minute consultation</span></div>
       </div>
+    </div>
+    <div class="wrap kb-how">
+      <div class="head kb-how-head">
+        <span class="kicker">How we set it up</span>
+        <h2>From Scattered Files to Instant Answers.</h2>
+      </div>
+      <ol class="kb-steps">
+        <li><span class="kb-num">01</span><div class="kb-card"><span class="kb-ic"><svg width="24" height="24" aria-hidden="true"><use href="#doc"/></svg></span><b>Connect your files</b><p>SharePoint, OneDrive, Outlook, and the spreadsheets and PDFs you already use.</p><div class="kb-tags"><span>SharePoint</span><span>OneDrive</span><span>Outlook</span><span>Excel &amp; PDF</span></div></div></li>
+        <li><span class="kb-num">02</span><div class="kb-card"><span class="kb-ic"><svg width="24" height="24" aria-hidden="true"><use href="#cloud"/></svg></span><b>We build it in your Azure</b><p>Azure OpenAI and Azure AI Search, set up inside your own Microsoft account.</p><div class="kb-tags"><span>Azure OpenAI</span><span>Azure AI Search</span><span>Entra ID sign-in</span></div></div></li>
+        <li class="done"><span class="kb-num">03</span><div class="kb-card"><span class="kb-ic"><svg width="24" height="24" aria-hidden="true"><use href="#spark"/></svg></span><b>Your team just asks</b><p>In Teams or a private web page. Every answer links back to the file it came from.</p><div class="kb-tags"><span>Microsoft Teams</span><span>Private web app</span><span>Source links</span></div></div></li>
+      </ol>
     </div>
   </section>
 
   <!-- SECURITY -->
-  <section id="security" class="sec">
+  <section id="security" class="sec bgpic">
+    <div class="bg photo" aria-hidden="true"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=2000&q=60" alt="" loading="lazy"></div>
     <div class="wrap sec-grid">
       <div>
         <div class="head" style="margin-bottom:28px">
@@ -1131,7 +1641,8 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
   </section>
 
   <!-- COMPARE -->
-  <section id="why">
+  <section id="why" class="bgpic">
+    <div class="bg photo" aria-hidden="true"><img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=2000&q=60" alt="" loading="lazy"></div>
     <div class="wrap">
       <div class="head">
         <span class="kicker">Why JS Digital</span>
@@ -1155,33 +1666,26 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
     </div>
   </section>
 
-  <div class="pager"><div class="wrap"><a class="next-page" href="#results"><span><small>Next</small><b>Client Results</b></span><i><svg width="24" height="24" aria-hidden="true"><use href="#arr"/></svg></i></a></div></div>
+  <div class="pager"><div class="wrap"><a class="next-page" href="#about"><span><small>Next</small><b>About Jorge</b></span><i><svg width="24" height="24" aria-hidden="true"><use href="#arr"/></svg></i></a></div></div>
   </div>
 
   <div class="view" data-view="results">
   <!-- RESULTS -->
-  <section id="results">
+  <section id="results" class="bgpic">
+    <div class="bg photo bg-video" aria-hidden="true"><video muted loop playsinline preload="none" poster="assets/results-poster.jpg" data-src="assets/results-loop.mp4"></video></div>
     <div class="wrap">
       <div class="head">
         <span class="kicker">Client results</span>
-        <h2>Real Long Island Businesses. Real Automation.</h2>
-        <p>We collaborate with real local companies like Rick's Clean Whips and JR Construction Paving. Here's what we built together.</p>
+        <h2>Real Long Island Businesses. Real Results.</h2>
+        <p>Websites and automations we built with local companies like Rick's Clean Whips and JR Construction Paving.</p>
       </div>
       <div class="res-grid">
         <article class="res main">
-          <div class="top"><div class="metric">15+<small>hrs / week saved</small></div><span class="pill">Construction &amp; paving</span></div>
-          <h3>JR Construction Paving: an AI lead assistant</h3>
-          <p class="lbl">JR was spending hours searching for jobs to bid on. Now an automation does the searching and sends him the best ones every week.</p>
-          <ul>
-            <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Pulls job posts from Nextdoor and SAM.gov through their APIs</li>
-            <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>AI filters each one for paving and construction work</li>
-            <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Builds and delivers a lead report every week</li>
-          </ul>
-          <div class="stack"><span>API integrations</span><span>AI filtering</span><span>Scheduled reports</span></div>
-          <blockquote>“I used to burn whole evenings digging for jobs to bid on. Now the best leads land in my inbox every week, already filtered. I just pick which ones to go after.”</blockquote>
-          <div class="who"><div><b>JR</b><span>Owner, JR Construction Paving</span></div></div>
-        </article>
-        <article class="res">
+          <a class="site-shot" href="https://rickscleanwhips.com" target="_blank" rel="noopener" aria-label="Visit rickscleanwhips.com (opens in a new tab)">
+            <span class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">rickscleanwhips.com</span></span>
+            <span class="live" aria-hidden="true">Live site</span>
+            <img src="assets/work-rickscleanwhips.jpg" width="1440" height="900" alt="Homepage of rickscleanwhips.com, the website we built for Rick's Clean Whips" loading="lazy">
+          </a>
           <div class="top"><div class="metric">Less admin.<small>More time detailing.</small></div><span class="pill">Auto detailing</span></div>
           <h3>Rick's Clean Whips: website &amp; automations</h3>
           <p class="lbl">Rick wanted to spend his time on cars, not on tech and paperwork. We built his website and automated his calendar and email, so the organizing runs itself.</p>
@@ -1189,37 +1693,32 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
             <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Business website with live Google reviews</li>
             <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Calendar automation that keeps bookings organized</li>
             <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Email automation that keeps the inbox under control</li>
+            <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Mobile-first build with a one-tap "Book" button on every page</li>
           </ul>
-          <div class="stack"><span>Website</span><span>Google reviews</span><span>Calendar automation</span><span>Email automation</span></div>
+          <div class="stack"><span>Custom website</span><span>Local SEO</span><span>Google reviews</span><span>Calendar automation</span><span>Email automation</span></div>
           <blockquote>“My bookings and emails basically run themselves now. I spend my time on the cars instead of my phone, and the new site brings customers in with my reviews front and center.”</blockquote>
           <div class="who"><div><b>Rick</b><span>Owner, Rick's Clean Whips</span></div><a href="https://rickscleanwhips.com" target="_blank" rel="noopener">Visit site ↗</a></div>
         </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- RECENT WORK -->
-  <section id="work" class="work">
-    <div class="wrap">
-      <div class="head">
-        <span class="kicker">Recent work</span>
-        <h2>Websites we build for clients.</h2>
-      </div>
-      <div class="work-grid">
-        <article class="proj">
-          <div class="pic photo"><img src="https://images.unsplash.com/photo-1556912173-3bb406ef7e77?auto=format&fit=crop&w=1400&q=72" alt="A bright white kitchen with copper hardware" loading="lazy"></div>
-          <div class="body">
-            <span class="kicker">Website template</span>
-            <h3>Long Island Home Services</h3>
-            <p>A premium, mobile-first site with estimate form, before-and-after gallery, and reviews built in. Made for remodelers, contractors, and home service pros.</p>
-            <div class="stack"><span>Mobile-first</span><span>Estimate form</span><span>Before &amp; after gallery</span><span>Local SEO</span></div>
-          </div>
+        <article class="res">
+          <div class="lead-shot" role="img" aria-label="Sample of the weekly lead report the automation sends JR: new job posts from SAM.gov and Nextdoor, each scored for fit"><span class="bar" aria-hidden="true"><i></i><i></i><i></i><span class="url">Outlook · Weekly lead report</span></span><span class="live" aria-hidden="true">Sample report</span><div class="lr" aria-hidden="true"><div class="lr-head"><b>Your leads this week</b><span>12 new · <em>4 strong matches</em></span></div><ul><li><span class="src gov">SAM.gov</span><span class="t"><b>Parking lot resurfacing, municipal</b><small>Suffolk County</small></span><span class="fit">94<small>fit</small></span></li><li><span class="src nd">Nextdoor</span><span class="t"><b>Driveway repaving, ~1,200 sq ft</b><small>Hicksville</small></span><span class="fit">91<small>fit</small></span></li><li><span class="src gov">SAM.gov</span><span class="t"><b>Asphalt repair &amp; sealcoating</b><small>Nassau County</small></span><span class="fit">88<small>fit</small></span></li><li><span class="src nd">Nextdoor</span><span class="t"><b>Paver walkway + patio</b><small>Massapequa</small></span><span class="fit">76<small>fit</small></span></li></ul></div></div>
+          <div class="top"><div class="metric">15+<small>hrs / week saved</small></div><span class="pill">Construction &amp; paving</span></div>
+          <h3>JR Construction Paving: an AI lead assistant</h3>
+          <p class="lbl">JR was spending hours searching for jobs to bid on. Now an automation does the searching and sends him the best ones every week.</p>
+          <ul>
+            <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Pulls job posts from Nextdoor and SAM.gov through their APIs</li>
+            <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>AI reads each post and keeps only paving and construction work</li>
+            <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Removes duplicates and jobs outside his service area</li>
+            <li><svg width="18" height="18" aria-hidden="true"><use href="#chk"/></svg>Scores every lead for fit and emails a ranked report every week</li>
+          </ul>
+          <div class="stack"><span>REST APIs</span><span>Azure OpenAI</span><span>Lead scoring</span><span>Scheduled workflow</span><span>Email reports</span></div>
+          <blockquote>“I used to burn whole evenings digging for jobs to bid on. Now the best leads land in my inbox every week, already filtered. I just pick which ones to go after.”</blockquote>
+          <div class="who"><div><b>JR</b><span>Owner, JR Construction Paving</span></div></div>
         </article>
       </div>
     </div>
   </section>
 
-  <div class="pager"><div class="wrap"><a class="next-page" href="#about"><span><small>Next</small><b>About Jorge</b></span><i><svg width="24" height="24" aria-hidden="true"><use href="#arr"/></svg></i></a></div></div>
+  <div class="pager"><div class="wrap"><a class="next-page" href="#how"><span><small>Next</small><b>How It Works</b></span><i><svg width="24" height="24" aria-hidden="true"><use href="#arr"/></svg></i></a></div></div>
   </div>
 
   <div class="view" data-view="about">
@@ -1235,7 +1734,7 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
           <span class="kicker">Who you're working with</span>
           <h2>An Engineer Who Speaks Plain English.</h2>
         </div>
-        <p>I'm Jorge, a software engineer from Long Island. I build AI apps, APIs, and automations on Azure for enterprise IT. I started JS Digital Co. to bring that same technology to local businesses, without the enterprise price tag.</p>
+        <p>I'm Jorge, a software engineer from Long Island. I build websites, AI apps, APIs, and automations, and in enterprise IT I work on Azure every day. I started JS Digital Co. to give local businesses a website that brings in customers and the technology to handle them, without the enterprise price tag.</p>
         <p>You deal with me directly. I'll learn how your business runs, explain everything without jargon, and only automate what makes sense.</p>
         <div class="creds">
           <div><b>15+<small>hrs / week</small></b><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><span>Manual work saved with automations I built in enterprise IT</span></div>
@@ -1252,21 +1751,25 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
   </section>
 
   <!-- FAQ -->
-  <section id="faq" class="faq" style="padding-top:0">
+  <section id="faq" class="faq faq-bg">
+    <div class="photo" aria-hidden="true"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=2000&q=70" alt="" loading="lazy"></div>
     <div class="wrap faq-grid">
-      <div class="head" style="margin:0">
+      <div class="head faq-head" style="margin:0">
         <span class="kicker">FAQ</span>
-        <h2>Questions Owners Ask.</h2>
+        <h2>Questions Owners <span class="hl">Ask.</span></h2>
+        <p>Straight answers about websites, automation, AI, and what working with us looks like.</p>
+        <a class="faq-ask" href="#assess"><small>Still have a question?</small><b>Ask us directly <svg width="18" height="18" aria-hidden="true"><use href="#arr"/></svg></b></a>
       </div>
       <div>
-        <details open><summary>How much does it cost?</summary><p>It depends on what we build. Every project starts with a free consultation, and you get a clear plan and price before any work begins.</p></details>
+        <details open><summary>Do you build websites from scratch?</summary><p>Yes. Every site is custom-built for your business: mobile-first, fast, and set up with your Google Business Profile and live reviews. We can also connect it to automations so new leads get a reply right away.</p></details>
+        <details><summary>Can you redo my current website?</summary><p>Yes. We'll look at what's working on your current site, keep your domain, and rebuild it so it's faster, works well on phones, and makes it easy for customers to reach you.</p></details>
+        <details><summary>How much does it cost?</summary><p>It depends on what we build. Every project starts with a free consultation, and you get a clear plan and price before any work begins.</p></details>
         <details><summary>Is my business data safe?</summary><p>Yes. We build inside your own Microsoft account with secure sign-in, limited access for each automation, and a log of every action. Your data doesn't go into a public AI tool.</p></details>
         <details><summary>What is a "secure AI database"?</summary><p>It's a private AI assistant that knows your business. We store your documents and records in your Azure account and connect them to Azure OpenAI, so your team can ask questions and get answers with links to the source files. Only people you approve can use it.</p></details>
         <details><summary>Do I need Microsoft 365 or Azure already?</summary><p>No. If you already use Microsoft 365, we build on it. If not, we'll set up only what you need and keep the monthly cost small.</p></details>
         <details><summary>Will AI replace my staff?</summary><p>No. It takes the repetitive work off their plate so they can spend time on customers and jobs. You stay in control of every important decision.</p></details>
         <details><summary>What if an automation breaks?</summary><p>You get an alert, and so do we. We monitor what we build and fix problems fast. Every automation also has an off switch.</p></details>
         <details><summary>Can you set up our computers and devices?</summary><p>Yes. We deploy and secure new laptops and phones with Microsoft Intune, so each one arrives ready to work, with the right apps and security settings, and can be locked or wiped if it's lost. Larger rollouts are handled with our certified engineering partners.</p></details>
-        <details><summary>Do you still build websites?</summary><p>Yes, as part of our Website &amp; Marketing Package. It's a business site, Google profile, and reviews, connected to your automations so new leads are handled automatically.</p></details>
       </div>
     </div>
   </section>
@@ -1276,12 +1779,12 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
 
   <!-- CLOSE -->
   <section class="close" id="contact">
-    <div class="photo"><img src="https://images.unsplash.com/photo-1579847188804-ecba0e2ea330?auto=format&fit=crop&w=2000&q=70" alt="" loading="lazy"></div>
+    <div class="photo"><img src="https://images.unsplash.com/photo-1542744094-3a31f272c490?auto=format&fit=crop&w=2000&q=70" alt="" loading="lazy"></div>
     <div class="wrap">
       <div>
         <span class="kicker" style="color:var(--accent)">Free consultation</span>
-        <h2 style="margin-top:18px">Get Your Hours <span class="hl">Back.</span></h2>
-        <p>In 30 minutes, we'll show you what you can automate and how to do it securely.</p>
+        <h2 style="margin-top:18px">Get a Website That <span class="hl">Works.</span></h2>
+        <p>In 30 minutes, we'll plan your website and show you what you can automate along the way.</p>
       </div>
       <div class="side">
         <a class="btn btn-primary" href="#assess">Book My Free Consultation <svg width="20" height="20" aria-hidden="true"><use href="#arr"/></svg></a>
@@ -1297,28 +1800,66 @@ dialog.offer::backdrop{background:rgba(10,8,6,.55);backdrop-filter:blur(10px)}
     <div>
       <a class="brand" href="#home" style="color:var(--on-night)">
         <svg width="44" height="44" aria-hidden="true"><use href="#mark"/></svg>
-        <span class="wm"><b>JS Digital <span>Co.</span></b><small>AI · Azure · Automation</small></span>
+        <span class="wm"><b>JS Digital <span>Co.</span></b><small>Websites · Automation · AI</small></span>
       </a>
-      <p class="blurb">Automation and secure AI consulting on Microsoft Azure for Long Island businesses.</p>
+      <p class="blurb">Custom websites and automation for Long Island businesses, plus private AI and Microsoft 365 setup.</p>
     </div>
-    <div><h4>Services</h4><ul><li><a href="#services">Workflow automation</a></li><li><a href="#private-ai">Secure AI database</a></li><li><a href="#services">M365, security &amp; devices</a></li><li><a href="#services">Website &amp; marketing</a></li></ul></div>
-    <div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#results">Results</a></li><li><a href="#how">How it works</a></li><li><a href="#faq">FAQ</a></li></ul></div>
-    <div><h4>Contact</h4><ul><li>Long Island, NY</li><li><a href="tel:+16315783517">(631) 578-3517</a></li><li><a href="#assess">Contact form</a></li><li><a href="https://www.linkedin.com/in/jorge-samaniego048" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+    <div><h4>Services</h4><ul><li><a href="#services">Websites &amp; marketing</a></li><li><a href="#services">Workflow automation</a></li><li><a href="#private-ai">Secure AI database</a></li><li><a href="#services">M365, security &amp; devices</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#results">Our work</a></li><li><a href="#how">How it works</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li>Serving Nassau &amp; Suffolk County, NY</li><li><a href="tel:+16315783517">(631) 578-3517</a></li><li><a href="#assess">Contact form</a></li><li><a href="https://www.linkedin.com/in/jorge-samaniego048" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
   </div>
-  <div class="fbase"><div class="wrap"><span>© 2026 JS Digital Co. · Long Island, NY</span><span>Microsoft, Azure, and Microsoft 365 are trademarks of Microsoft. Stock photos via Unsplash.</span></div></div>
+  <div class="fbase"><div class="wrap"><span>© 2026 JS Digital Co. · Long Island, NY</span><span>Microsoft, Azure, and Microsoft 365 are trademarks of Microsoft. Stock photos via Unsplash, video via Pexels.</span></div></div>
 </footer>
 
 <dialog class="offer" id="offer" aria-labelledby="offerTitle">
   <div class="in">
     <button class="x" type="button" id="offerClose" aria-label="Close"><svg width="26" height="26" aria-hidden="true"><use href="#xx"/></svg></button>
     <svg width="64" height="64" aria-hidden="true"><use href="#mark"/></svg>
-    <h3 id="offerTitle">Get a Free Automation Consultation</h3>
-    <p>Find out which tasks your team can stop doing by hand. No cost, no pressure.</p>
+    <h3 id="offerTitle">Get a Free Website Consultation</h3>
+    <p>Find out what a new website could do for your business. No cost, no pressure.</p>
     <a class="btn btn-primary" href="#assess" id="offerGo">Claim My Free Consultation</a>
   </div>
 </dialog>
 
 <script>
+/* Service-area strip: duplicate the list once so the scroll loops seamlessly. */
+(function(){
+  var mv=document.querySelector('.areas-move'); if(!mv) return;
+  var copy=mv.firstElementChild.cloneNode(true); copy.setAttribute('aria-hidden','true'); mv.appendChild(copy);
+})();
+
+/* Closing section: line draws down, then the content rises in, top to bottom. */
+(function(){
+  var close=document.querySelector('.close'), main=document.querySelector('main');
+  if(!close||!main) return;
+  document.documentElement.classList.add('flow-js');
+  function check(){
+    if(close.getBoundingClientRect().top < window.innerHeight*0.9){
+      close.classList.add('in'); main.classList.add('flow-in');
+      ['scroll','resize','hashchange'].forEach(function(t){window.removeEventListener(t,check)});
+    }
+  }
+  ['scroll','resize','hashchange'].forEach(function(t){window.addEventListener(t,check,{passive:true})});
+  check(); setTimeout(check,300);
+})();
+
+/* Background videos: only load and play while their page is open and on screen. */
+(function(){
+  var vids=[].slice.call(document.querySelectorAll('video[data-src]')); if(!vids.length) return;
+  var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var save=navigator.connection&&navigator.connection.saveData;
+  if(still||save) return; /* poster image stays */
+  function check(){
+    vids.forEach(function(v){
+      var r=v.getBoundingClientRect(), on=v.offsetParent!==null&&r.bottom>0&&r.top<innerHeight;
+      if(on){ if(!v.src){v.src=v.getAttribute('data-src')} if(v.paused){var p=v.play(); if(p&&p.catch) p.catch(function(){})} }
+      else if(v.src&&!v.paused) v.pause();
+    });
+  }
+  ['scroll','resize','hashchange'].forEach(function(t){addEventListener(t,check,{passive:true})});
+  check(); setTimeout(check,400);
+})();
+
 /* Photos that fail to load fall back to the designed background behind them. */
 document.querySelectorAll('.photo img').forEach(function(img){
   function bad(){img.classList.add('gone')}
@@ -1328,8 +1869,24 @@ document.querySelectorAll('.photo img').forEach(function(img){
 
 /* Consultation form: posts to FormSubmit, which emails the request to Jorge. The visitor never leaves the page.
    The first submission sends Jorge a one-time activation email; requests arrive after he confirms it. */
+/* Unlisted consultation pages reuse the home page form and founder note, with the topic preselected. */
 (function(){
-  var f=document.getElementById('assess'), out=document.getElementById('sent'), btn=f.querySelector('button[type=submit]');
+  var src=document.getElementById('assess'), founder=document.querySelector('.consult .founder');
+  [].forEach.call(document.querySelectorAll('[data-form-slot]'),function(slot){
+    var key=slot.closest('.view').getAttribute('data-view'), f=src.cloneNode(true);
+    f.id='assess-'+key;
+    [].forEach.call(f.querySelectorAll('[id]'),function(el){el.id+='-'+key});
+    [].forEach.call(f.querySelectorAll('label[for]'),function(l){l.htmlFor+='-'+key});
+    f.querySelector('h2').textContent=slot.getAttribute('data-title');
+    [].forEach.call(f.querySelector('[name=need]').options,function(o){o.defaultSelected=o.text===slot.getAttribute('data-need')});
+    f.setAttribute('data-source',slot.getAttribute('data-source'));
+    slot.replaceWith(f);
+  });
+  [].forEach.call(document.querySelectorAll('[data-founder]'),function(s){ if(founder) s.replaceWith(founder.cloneNode(true)); else s.remove() });
+})();
+
+[].forEach.call(document.querySelectorAll('form.lead'),function(f){
+  var out=f.querySelector('.sent'), btn=f.querySelector('button[type=submit]');
   var ENDPOINT='https://formsubmit.co/ajax/jorgemsamaniego@gmail.com';
   function esc(s){return String(s).replace(/[<>&]/g,'')}
   function say(html){out.className='sent show';out.innerHTML=html}
@@ -1347,7 +1904,8 @@ document.querySelectorAll('.photo img').forEach(function(img){
       'Business':d.get('company'),
       'Phone':d.get('phone'),
       'Needs help with':d.get('need'),
-      'Team size':d.get('size')||'Not given'
+      'Team size':d.get('size')||'Not given',
+      'Sent from':f.getAttribute('data-source')||'Website'
     };
     var label=btn.innerHTML; btn.disabled=true; btn.textContent='Sending…'; out.className='sent';
     fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
@@ -1362,7 +1920,7 @@ document.querySelectorAll('.photo img').forEach(function(img){
       })
       .then(function(){btn.disabled=false;btn.innerHTML=label});
   });
-})();
+});
 
 /* Pages: the site is split into views. Links show the view that holds their target
    instead of scrolling one long page. The contact block and footer show on every view. */
@@ -1528,6 +2086,7 @@ document.querySelectorAll('.photo img').forEach(function(img){
     },900);
   }
   form.addEventListener('submit',function(e){e.preventDefault();ask(input.value)});
+  QA[1].asked=true; /* shown pre-loaded in the page */
   chips();
 })();
 
